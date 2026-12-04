@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-11-28",
   "bit": "2026-12-04"
  },
- "uretildi": "2026-12-04T11:54:36+03:00",
+ "uretildi": "2026-12-04T21:49:42+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -17,14 +17,14 @@ SAHNE_GUN({
   }
  ],
  "sayim": {
-  "toplam": 98,
-  "turk": 38,
-  "yabanci": 60,
-  "gosterilen": 82,
+  "toplam": 102,
+  "turk": 39,
+  "yabanci": 63,
+  "gosterilen": 85,
   "anime": 14,
-  "wikiEslesen": 62,
-  "ilgiVerisiOlan": 62,
-  "platformBilinen": 68
+  "wikiEslesen": 64,
+  "ilgiVerisiOlan": 64,
+  "platformBilinen": 69
  },
  "hatalar": [],
  "yapimlar": [
@@ -55,8 +55,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 6.1,
-   "oySayisi": 86,
+   "puan": 6.163,
+   "oySayisi": 95,
    "platformlar": {
     "flatrate": [
      "Amazon Prime Video"
@@ -105,8 +105,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.0,
-   "oySayisi": 25,
+   "puan": 7.217,
+   "oySayisi": 30,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -124,6 +124,143 @@ SAHNE_GUN({
      "onceki7": 5879,
      "degisim": 9.265
     },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "film-1591961",
+   "tmdbId": 1591961,
+   "tur": "film",
+   "koken": "yabanci",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "Çılgın Feminist Sevgilim",
+   "orijinalAd": "僕の狂ったフェミ彼女",
+   "yil": "2026",
+   "ozet": "Bir kırtasiye şirketinde sıradan ve düzenli bir hayat süren ofis çalışanı Haruki Kimura’nın, yedi yıl önce kendisini aniden terk eden ilk aşkıyla beklenmedik bir anda yeniden karşılaşmasıyla başlıyor. Haruki, kendisini “iyi bir adam” olarak tanımlayan, geleneksel ilişki dinamiklerine alışkın ve hayatı olduğu gibi kabullenen sakin bir karakterdir.  Ancak yedi yıl sonra bir kadın hakları gösterisinde karşısına çıkan eski sevgilisi, artık eskiden tanıdığı o uysal ve uyumlu genç kadın değildir. Aradan geçen yıllarda bambaşka bir dünya görüşü edinen genç kadın, hayatının merkezine kadın haklarını ve toplumsal cinsiyet eşitliğini koymuş, tavizsiz ve tutkulu bir aktiviste dönüşmüştür.  Haruki, eski sevgilisine duyduğu hislerin hâlâ canlı olduğunu fark ettiğinde onu yeniden kazanmak ve eski günlerdeki “sevimli kız arkadaş” haline döndürmek için bir plan yapar. Ne var ki karşısındaki kadın ne ideallerinden ne de savunduğu haklardan tek bir adım bile geri atmaya niyetlidir...",
+   "poster": "/hCfh4EaIrUJSUoK1zzh034naIUJ.jpg",
+   "arkaplan": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+   "turler": [
+    "Romantik",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 6.5,
+   "oySayisi": 2,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q141657988",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "film-1379537",
+   "tmdbId": 1379537,
+   "tur": "film",
+   "koken": "yabanci",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "The Gallerist",
+   "orijinalAd": "The Gallerist",
+   "yil": "2026",
+   "ozet": "Kariyerini kurtarmak için çırpınan fırsatçı bir galerici, Art Basel Miami'de bir cesedi sanat eseri diye yutturunca fenomenlerin ve polisin dikkatini çeker.",
+   "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+   "arkaplan": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+   "turler": [
+    "Komedi",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 6.75,
+   "oySayisi": 10,
+   "platformlar": {},
+   "wikidata": "Q131381634",
+   "wiki": {
+    "tr": "The Gallerist",
+    "en": "The Gallerist (film)"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 21,
+     "onceki7": 8,
+     "degisim": 2.625
+    },
+    "en": {
+     "son7": 22844,
+     "onceki7": 7983,
+     "degisim": 2.862
+    },
+    "trEnOran": 0.0009
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": false,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "film-1519780",
+   "tmdbId": 1519780,
+   "tur": "film",
+   "koken": "yabanci",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "Saftirik Greg'in Günlüğü: Tam Bir Felaket!",
+   "orijinalAd": "Diary of a Wimpy Kid Christmas: The Getaway",
+   "yil": "2026",
+   "ozet": "Greg Heffley ve ailesi şehirden gidiyor! Soğuk havaların başlaması ve Noel tatili yaklaşırken Heffley ailesi, çokça ihtiyaç duydukları dinlenme ve rahatlama için tropik bir tatil beldesine kaçmaya karar verir. Cennetteymiş gibi geçirecekleri birkaç gün Greg ve bitkin ailesine harika gelecektir. Ancak Heffley'ler kısa süre sonra bu cennetin göründüğü gibi olmadığını keşfederler. Güneş zehirlenmesi, mide rahatsızlıkları ve zehirli yaratıklar ailenin tatilini mahveder.",
+   "poster": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+   "arkaplan": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+   "turler": [
+    "Animasyon",
+    "Komedi",
+    "Aile"
+   ],
+   "ulkeler": [
+    "CA",
+    "US"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": "Q142103526",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": null,
@@ -183,9 +320,9 @@ SAHNE_GUN({
    "listeler": [
     "dijital-cikis"
    ],
-   "ad": "Yarımada",
+   "ad": "Peninsula",
    "orijinalAd": "Yarımada",
-   "yil": null,
+   "yil": "2026",
    "ozet": "Gerçek ve hayal arasındaki sınırları giderek kaybeden Adanın, çocukluk arkadaşı Lale'nin yıldönümü yaklaştıkça  içinde bastırdığı duygular açığa çıkar.Geçmişe ve anılarına sıkı sıkıya sarılan  Ada'nın bilinçaltı, kendi benliğini kazanmakta ve Adayı anlamakta zorlandığı bir yolculuğa çıkarmaktadır. Kısa film yas sürecini geride kalanın içsel  yolculuğu üzerinden ele alırken kayıp, bağlılık ve kabullenme kavramlarını sorgular.",
    "poster": "/rB8Yp6Tp2hivleSNv8PK0Rh2IS.jpg",
    "arkaplan": null,
@@ -242,11 +379,11 @@ SAHNE_GUN({
    "puan": 8.6,
    "oySayisi": 56,
    "platformlar": {
-    "ads": [
-     "puhutv"
-    ],
     "flatrate": [
      "Amazon Prime Video"
+    ],
+    "ads": [
+     "puhutv"
     ]
    },
    "wikidata": "Q131195670",
@@ -409,6 +546,47 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-339362",
+   "tmdbId": 339362,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Çiçekçi Kız",
+   "orijinalAd": "Çiçekçi Kız",
+   "yil": "2026",
+   "ozet": "Helin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
+   "poster": "/6Xr5GQqwxceVpzpKXC6ZOt42slH.jpg",
+   "arkaplan": "/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
+   "turler": [
+    "Dram",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 4.0,
+   "oySayisi": 2,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-03"
+  },
+  {
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-119806",
@@ -545,47 +723,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-06",
    "sonBolum": "2026-11-29"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-339362",
-   "tmdbId": 339362,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Çiçekçi Kız",
-   "orijinalAd": "Çiçekçi Kız",
-   "yil": "2026",
-   "ozet": "Helin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
-   "poster": "/6Xr5GQqwxceVpzpKXC6ZOt42slH.jpg",
-   "arkaplan": "/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
-   "turler": [
-    "Dram",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 4.0,
-   "oySayisi": 2,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-03"
   },
   {
    "goster": true,
@@ -897,7 +1034,7 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": null,
+   "sonrakiBolum": "2026-12-04",
    "sonBolum": "2026-12-03"
   },
   {
@@ -1027,7 +1164,7 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": null,
-   "sonBolum": "2026-11-26"
+   "sonBolum": "2026-12-03"
   },
   {
    "goster": true,
@@ -1072,46 +1209,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-05",
    "sonBolum": "2026-11-28"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-238522",
-   "tmdbId": 238522,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Kod Adı: Kırlangıç",
-   "orijinalAd": "Kod Adı: Kırlangıç",
-   "yil": "2023",
-   "ozet": "Aynı mahallede yaşayan çocukların ortak merakı teknolojidir. Drone tasarlamak için bir araya gelen çocuklara yardım edenler de olur, onları engellemeye çalışan kötüler de…",
-   "poster": "/zCdzrmQL1GKy7bsj2gh5t3wxHS6.jpg",
-   "arkaplan": "/v1OzlMem6bMPcG4dT9BJSeibXDG.jpg",
-   "turler": [
-    "Aksiyon & Macera"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 10.0,
-   "oySayisi": 1,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-06",
-   "sonBolum": "2026-11-29"
   },
   {
    "goster": true,
@@ -1167,6 +1264,46 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-238522",
+   "tmdbId": 238522,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Kod Adı: Kırlangıç",
+   "orijinalAd": "Kod Adı: Kırlangıç",
+   "yil": "2023",
+   "ozet": "Aynı mahallede yaşayan çocukların ortak merakı teknolojidir. Drone tasarlamak için bir araya gelen çocuklara yardım edenler de olur, onları engellemeye çalışan kötüler de…",
+   "poster": "/zCdzrmQL1GKy7bsj2gh5t3wxHS6.jpg",
+   "arkaplan": "/v1OzlMem6bMPcG4dT9BJSeibXDG.jpg",
+   "turler": [
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 10.0,
+   "oySayisi": 1,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-06",
+   "sonBolum": "2026-11-29"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-340591",
    "tmdbId": 340591,
    "tur": "dizi",
@@ -1181,6 +1318,7 @@ SAHNE_GUN({
    "poster": "/6CVXeusEugERaytHpoV2ffgcnHO.jpg",
    "arkaplan": "/3rJpnawgdzeBMT8ldQ7pLi2tvVj.jpg",
    "turler": [
+    "Aile",
     "Dram"
    ],
    "ulkeler": [
@@ -1293,6 +1431,46 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-332679",
+   "tmdbId": 332679,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Sevdan Bir Ateş",
+   "orijinalAd": "Sevdan Bir Ateş",
+   "yil": "2026",
+   "ozet": "Mirza ve Leyla’nın düğünü nikaha bir kaç saat kala Leyla’nın ortadan kaybolmasıyla yarım kalır. Aradan geçen yedi yılda Leyla’dan kimse bir haber alamaz. Mirza’nın yeniden hayatını kurmaya karar verdiği ve Destan’la evlenmek üzere gün Mirza’nın yedi aylık yeğeni Kerem insan kaçaklığı yapan öz babası tarafından kaçırılınca Mirza yeğenini ve onu kaçıran eniştesini bulmak için Halep’e gider. Ancak Halep sadece Kerem’i değil, yedi senedir kendisini acılar içinde bırakan Leyla’yı da geri verecektir Mirza’ya. Leyla’yı ve öz kızı olduğunu bilmediği 6 yaşındaki Hüma’yı Suriye’den kaçırmak için zorlu bir mücadele eden Mirza’yı Kapadokya’da da kendi ailesine karşı vereceği çetin bir mücadele beklemektedir.",
+   "poster": "/pmHRDFAZukHw089H58c6b6EUilQ.jpg",
+   "arkaplan": "/hRX9muBkJGRydSFh0KvRcpgUJ56.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": "Q141452320",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-09",
+   "sonBolum": "2026-12-02"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-333438",
    "tmdbId": 333438,
    "tur": "dizi",
@@ -1325,7 +1503,7 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": null,
+   "sonrakiBolum": "2026-12-10",
    "sonBolum": "2026-12-03"
   },
   {
@@ -1374,46 +1552,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
-   "id": "dizi-332679",
-   "tmdbId": 332679,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Sevdan Bir Ateş",
-   "orijinalAd": "Sevdan Bir Ateş",
-   "yil": "2026",
-   "ozet": "Mirza ve Leyla’nın düğünü nikaha bir kaç saat kala Leyla’nın ortadan kaybolmasıyla yarım kalır. Aradan geçen yedi yılda Leyla’dan kimse bir haber alamaz. Mirza’nın yeniden hayatını kurmaya karar verdiği ve Destan’la evlenmek üzere gün Mirza’nın yedi aylık yeğeni Kerem insan kaçaklığı yapan öz babası tarafından kaçırılınca Mirza yeğenini ve onu kaçıran eniştesini bulmak için Halep’e gider. Ancak Halep sadece Kerem’i değil, yedi senedir kendisini acılar içinde bırakan Leyla’yı da geri verecektir Mirza’ya. Leyla’yı ve öz kızı olduğunu bilmediği 6 yaşındaki Hüma’yı Suriye’den kaçırmak için zorlu bir mücadele eden Mirza’yı Kapadokya’da da kendi ailesine karşı vereceği çetin bir mücadele beklemektedir.",
-   "poster": "/pmHRDFAZukHw089H58c6b6EUilQ.jpg",
-   "arkaplan": "/hRX9muBkJGRydSFh0KvRcpgUJ56.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": "Q141452320",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-09",
-   "sonBolum": "2026-12-02"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
    "id": "dizi-332614",
    "tmdbId": 332614,
    "tur": "dizi",
@@ -1446,7 +1584,7 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": null,
+   "sonrakiBolum": "2026-12-08",
    "sonBolum": "2026-12-01"
   },
   {
@@ -1620,6 +1758,44 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-327524",
+   "tmdbId": 327524,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Hikayeden Adamlar",
+   "orijinalAd": "Hikayeden Adamlar",
+   "yil": "2024",
+   "ozet": "Radyonun Resimlisi",
+   "poster": "/rKaCi4PHCBklfno0nxXtedOBOkq.jpg",
+   "arkaplan": null,
+   "turler": [],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-04",
+   "sonBolum": "2026-11-27"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-340683",
    "tmdbId": 340683,
    "tur": "dizi",
@@ -1654,44 +1830,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-05",
    "sonBolum": "2026-11-29"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-327524",
-   "tmdbId": 327524,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Hikayeden Adamlar",
-   "orijinalAd": "Hikayeden Adamlar",
-   "yil": "2024",
-   "ozet": "Radyonun Resimlisi",
-   "poster": "/rKaCi4PHCBklfno0nxXtedOBOkq.jpg",
-   "arkaplan": null,
-   "turler": [],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-04",
-   "sonBolum": "2026-11-27"
   },
   {
    "goster": true,
@@ -1779,6 +1917,44 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-344658",
+   "tmdbId": 344658,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Yabik Az Demli Ekip",
+   "orijinalAd": "Yabik Az Demli Ekip",
+   "yil": "2026",
+   "ozet": "Maceraperest Az Demli Ekip, Baykuş adlı yıldız gemisiyle galaksinin keşfedilmemiş köşelerine yolculuk ederken Yabik, bu ailenin bir parçası hâline gelir.",
+   "poster": "/uMzX5r1ztXCJVci9hrfHQBDqEvm.jpg",
+   "arkaplan": null,
+   "turler": [],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-04",
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-344635",
    "tmdbId": 344635,
    "tur": "dizi",
@@ -1789,8 +1965,8 @@ SAHNE_GUN({
    "ad": "Hurdadan Altina-Gizli Garajlar",
    "orijinalAd": "Hurdadan Altina-Gizli Garajlar",
    "yil": "2026",
-   "ozet": null,
-   "poster": "/yixLehojqKpZkZMtm4KyFJ4EaH0.jpg",
+   "ozet": "İlk sezon, Dubai'deki hasarlı lüks araçlar ve BAE'deki çıkma parça ticaretiyle başlayıp Kaliforniya'nın Sun Valley bölgesine uzanıyor. Ardından özel bir garajdaki hiper otomobillerin örtüleri kalkıyor. Florida'da sıra dışı Mercedes dönüşümleri ve farklı dönemlerden koleksiyon otomobilleri inceleniyor. Altı bölüm, otomobil dünyasının hurda sahalarıyla korunan hazinelerini bir araya getiriyor.",
+   "poster": "/dvxk3cEWwV2hGYux5ZvzhAdgkVf.jpg",
    "arkaplan": "/pOt5qHm7Rq3iYWLpSoeDn2LW9N.jpg",
    "turler": [],
    "ulkeler": [
@@ -1887,7 +2063,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.03,
-   "oySayisi": 11216,
+   "oySayisi": 11218,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -2144,61 +2320,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-1877",
-   "tmdbId": 1877,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Fineas ve Förb",
-   "orijinalAd": "Phineas and Ferb",
-   "yil": "2007",
-   "ozet": "Yaz tatilindeki iki iyi kalpli üvey kardeş, her gün onları ispiyonlamaya çalışan kontrolcü kız kardeşleri Candace'ı rahatsız eden büyük bir yeni projeye girişir. Bu arada, evcil ornitorenkleri kötü Dr. Doofenshmirtz'e karşı komplo kurar.",
-   "poster": "/j61o7i0IDA67xZ8oxFfMQlPidKk.jpg",
-   "arkaplan": "/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
-   "turler": [
-    "Animasyon",
-    "Komedi",
-    "Aile",
-    "Bilim Kurgu & Fantazi"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.883,
-   "oySayisi": 1104,
-   "platformlar": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
-   "wikidata": "Q217679",
-   "wiki": {
-    "tr": "Fineas ve Förb",
-    "en": "Phineas and Ferb"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 123,
-     "onceki7": 70,
-     "degisim": 1.757
-    },
-    "en": {
-     "son7": 13565,
-     "onceki7": 11091,
-     "degisim": 1.223
-    },
-    "trEnOran": 0.0091
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-01"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
    "id": "dizi-153312",
    "tmdbId": 153312,
    "tur": "dizi",
@@ -2221,7 +2342,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.324,
-   "oySayisi": 2989,
+   "oySayisi": 2991,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2412,6 +2533,61 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
+   "id": "dizi-1877",
+   "tmdbId": 1877,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Fineas ve Förb",
+   "orijinalAd": "Phineas and Ferb",
+   "yil": "2007",
+   "ozet": "Yaz tatilindeki iki iyi kalpli üvey kardeş, her gün onları ispiyonlamaya çalışan kontrolcü kız kardeşleri Candace'ı rahatsız eden büyük bir yeni projeye girişir. Bu arada, evcil ornitorenkleri kötü Dr. Doofenshmirtz'e karşı komplo kurar.",
+   "poster": "/j61o7i0IDA67xZ8oxFfMQlPidKk.jpg",
+   "arkaplan": "/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+   "turler": [
+    "Animasyon",
+    "Komedi",
+    "Aile",
+    "Bilim Kurgu & Fantazi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.883,
+   "oySayisi": 1104,
+   "platformlar": {
+    "flatrate": [
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q217679",
+   "wiki": {
+    "tr": "Fineas ve Förb",
+    "en": "Phineas and Ferb"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 123,
+     "onceki7": 70,
+     "degisim": 1.757
+    },
+    "en": {
+     "son7": 13565,
+     "onceki7": 11091,
+     "degisim": 1.223
+    },
+    "trEnOran": 0.0091
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-01"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
    "id": "dizi-80748",
    "tmdbId": 80748,
    "tur": "dizi",
@@ -2509,7 +2685,7 @@ SAHNE_GUN({
     },
     "trEnOran": 0.0169
    },
-   "sonrakiBolum": "2026-12-06",
+   "sonrakiBolum": "2026-12-05",
    "sonBolum": "2026-11-29"
   },
   {
@@ -2619,55 +2795,57 @@ SAHNE_GUN({
    "sonBolum": "2026-11-27"
   },
   {
-   "goster": true,
-   "kategori": null,
+   "goster": false,
+   "kategori": "anime",
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-294607",
-   "tmdbId": 294607,
+   "id": "dizi-220542",
+   "tmdbId": 220542,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "Trinity",
-   "orijinalAd": "Trinity",
-   "yil": "2026",
-   "ozet": "Savunma Bakanı ile özel bir bağ kuran kahraman bir deniz subayı, onu küresel boyutta bir komployla ilişkilendiren sırları gün yüzüne çıkarmaya başlar.",
-   "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-   "arkaplan": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+   "ad": "The Apothecary Diaries",
+   "orijinalAd": "薬屋のひとりごと",
+   "yil": "2023",
+   "ozet": "Maomao, eczacı olan babasıyla huzurlu bir hayat yaşıyordu. Ta ki bir gün saraya adi bir hizmetçi olarak satılana kadar. Ancak kraliyet ailesinin arasında uyumlu bir hayat yaşamaya uygun değildi. Bu yüzden imparatorluk varisleri hastalandığında, öne atılmaya ve bir tedavi bulmaya karar verir. Bu, onu terfi ettiren yakışıklı hadım ağası Jinşi'nin dikkatini çeker. Şimdiyse tıbbi gizemleri çözerek ismini duyuruyor",
+   "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
+   "arkaplan": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
    "turler": [
-    "Savaş & Politik",
-    "Dram",
-    "Suç"
+    "Animasyon",
+    "Gizem",
+    "Dram"
    ],
    "ulkeler": [
-    "GB",
-    "US"
+    "JP"
    ],
-   "puan": 5.736,
-   "oySayisi": 36,
+   "puan": 8.669,
+   "oySayisi": 724,
    "platformlar": {
     "flatrate": [
-     "Netflix"
+     "Crunchyroll"
+    ],
+    "ads": [
+     "Crunchyroll"
     ]
    },
-   "wikidata": "Q136031855",
+   "wikidata": "Q116787865",
    "wiki": {
     "tr": null,
-    "en": "Trinity (2026 TV series)"
+    "en": "The Apothecary Diaries (TV series)"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 152911,
-     "onceki7": 6529,
-     "degisim": 23.42
+     "son7": 8898,
+     "onceki7": 7870,
+     "degisim": 1.131
     },
     "trEnOran": null
    },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-01"
+   "sonrakiBolum": "2026-12-04",
+   "sonBolum": "2026-11-27"
   },
   {
    "goster": true,
@@ -2685,8 +2863,8 @@ SAHNE_GUN({
    "orijinalAd": "RuPaul's Drag Race",
    "yil": "2009",
    "ozet": "Tüm drag annelerinin annesi RuPaul'un sunduğu Emmy ödüllü programda Kraliçeler 100.000 dolarlık para ödülü ve Amerika'nın Yeni Drag Süperstarı unvanı için yarışıyor.",
-   "poster": "/yKWJnlYblBHeCc2PC8IwIJsBkxA.jpg",
-   "arkaplan": "/jNV9cnBRukyzUdBb1kw1UXY2l9R.jpg",
+   "poster": "/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+   "arkaplan": "/hEtBwhqAzHKihQ1H9QD2kj8bJ5.jpg",
    "turler": [
     "Gerçeklik"
    ],
@@ -2722,52 +2900,102 @@ SAHNE_GUN({
    "sonBolum": "2026-04-17"
   },
   {
-   "goster": false,
-   "kategori": "anime",
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-220542",
-   "tmdbId": 220542,
+   "id": "dizi-294607",
+   "tmdbId": 294607,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "The Apothecary Diaries",
-   "orijinalAd": "薬屋のひとりごと",
-   "yil": "2023",
-   "ozet": "Maomao, eczacı olan babasıyla huzurlu bir hayat yaşıyordu. Ta ki bir gün saraya adi bir hizmetçi olarak satılana kadar. Ancak kraliyet ailesinin arasında uyumlu bir hayat yaşamaya uygun değildi. Bu yüzden imparatorluk varisleri hastalandığında, öne atılmaya ve bir tedavi bulmaya karar verir. Bu, onu terfi ettiren yakışıklı hadım ağası Jinşi'nin dikkatini çeker. Şimdiyse tıbbi gizemleri çözerek ismini duyuruyor",
-   "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
-   "arkaplan": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+   "ad": "Trinity",
+   "orijinalAd": "Trinity",
+   "yil": "2026",
+   "ozet": "Savunma Bakanı ile özel bir bağ kuran kahraman bir deniz subayı, onu küresel boyutta bir komployla ilişkilendiren sırları gün yüzüne çıkarmaya başlar.",
+   "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "arkaplan": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
    "turler": [
-    "Animasyon",
-    "Gizem",
-    "Dram"
+    "Savaş & Politik",
+    "Dram",
+    "Suç"
    ],
    "ulkeler": [
-    "JP"
+    "GB",
+    "US"
    ],
-   "puan": 8.667,
-   "oySayisi": 723,
+   "puan": 5.9,
+   "oySayisi": 37,
    "platformlar": {
-    "ads": [
-     "Crunchyroll"
-    ],
     "flatrate": [
-     "Crunchyroll"
+     "Netflix"
     ]
    },
-   "wikidata": "Q116787865",
+   "wikidata": "Q136031855",
    "wiki": {
     "tr": null,
-    "en": "The Apothecary Diaries (TV series)"
+    "en": "Trinity (2026 TV series)"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 8898,
-     "onceki7": 7870,
-     "degisim": 1.131
+     "son7": 152911,
+     "onceki7": 6529,
+     "degisim": 23.42
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-01"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-103540",
+   "tmdbId": 103540,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Percy Jackson and the Olympians",
+   "orijinalAd": "Percy Jackson and the Olympians",
+   "yil": "2023",
+   "ozet": "Percy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
+   "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "arkaplan": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+   "turler": [
+    "Aksiyon & Macera",
+    "Bilim Kurgu & Fantazi",
+    "Dram",
+    "Aile"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.274,
+   "oySayisi": 895,
+   "platformlar": {
+    "flatrate": [
+     "Netflix",
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q96749211",
+   "wiki": {
+    "tr": null,
+    "en": "Percy Jackson and the Olympians (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 125872,
+     "onceki7": 138858,
+     "degisim": 0.906
     },
     "trEnOran": null
    },
@@ -2828,58 +3056,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-103540",
-   "tmdbId": 103540,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Percy Jackson and the Olympians",
-   "orijinalAd": "Percy Jackson and the Olympians",
-   "yil": "2023",
-   "ozet": "Percy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
-   "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-   "arkaplan": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-   "turler": [
-    "Aksiyon & Macera",
-    "Bilim Kurgu & Fantazi",
-    "Dram",
-    "Aile"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.274,
-   "oySayisi": 895,
-   "platformlar": {
-    "flatrate": [
-     "Netflix",
-     "Disney Plus"
-    ]
-   },
-   "wikidata": "Q96749211",
-   "wiki": {
-    "tr": null,
-    "en": "Percy Jackson and the Olympians (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 125872,
-     "onceki7": 138858,
-     "degisim": 0.906
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-04",
-   "sonBolum": "2026-11-27"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
    "id": "dizi-259909",
    "tmdbId": 259909,
    "tur": "dizi",
@@ -2901,8 +3077,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.534,
-   "oySayisi": 798,
+   "puan": 8.5,
+   "oySayisi": 799,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -3098,7 +3274,7 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.429,
+   "puan": 7.4,
    "oySayisi": 1092,
    "platformlar": {
     "flatrate": [
@@ -3278,55 +3454,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-293607",
-   "tmdbId": 293607,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "100 Days of Deception",
-   "orijinalAd": "100일의 거짓말",
-   "yil": "2026",
-   "ozet": "Gyeongseong'un en usta yankesicisi, özgürlüğüne kavuşma umuduyla Japon sömürge yönetimine sızar, ancak sırları ele geçirmeye çalışırken hedefindeki adamın oğluna âşık olur.",
-   "poster": "/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
-   "arkaplan": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-   "turler": [
-    "Aksiyon & Macera",
-    "Dram"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "puan": 9.1,
-   "oySayisi": 33,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q138003793",
-   "wiki": {
-    "tr": null,
-    "en": "100 Days of Deception"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 145021,
-     "onceki7": 68226,
-     "degisim": 2.126
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-11-29"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
    "id": "dizi-127635",
    "tmdbId": 127635,
    "tur": "dizi",
@@ -3374,6 +3501,104 @@ SAHNE_GUN({
    "sonBolum": "2026-12-02"
   },
   {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-101352",
+   "tmdbId": 101352,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "पंचायत",
+   "orijinalAd": "पंचायत",
+   "yil": "2020",
+   "ozet": null,
+   "poster": "/cPPhduQk1eX0MAE2JDaQRh3UZB5.jpg",
+   "arkaplan": "/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
+   "turler": [
+    "Komedi",
+    "Dram"
+   ],
+   "ulkeler": [
+    "IN"
+   ],
+   "puan": 8.208,
+   "oySayisi": 166,
+   "platformlar": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ]
+   },
+   "wikidata": "Q96398312",
+   "wiki": {
+    "tr": null,
+    "en": "Panchayat (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 69571,
+     "onceki7": 21950,
+     "degisim": 3.17
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-03"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-293607",
+   "tmdbId": 293607,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "100 Days of Deception",
+   "orijinalAd": "100일의 거짓말",
+   "yil": "2026",
+   "ozet": "Gyeongseong'un en usta yankesicisi, özgürlüğüne kavuşma umuduyla Japon sömürge yönetimine sızar, ancak sırları ele geçirmeye çalışırken hedefindeki adamın oğluna âşık olur.",
+   "poster": "/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
+   "arkaplan": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+   "turler": [
+    "Aksiyon & Macera",
+    "Dram"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 9.1,
+   "oySayisi": 33,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q138003793",
+   "wiki": {
+    "tr": null,
+    "en": "100 Days of Deception"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 145021,
+     "onceki7": 68226,
+     "degisim": 2.126
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-11-29"
+  },
+  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": false,
@@ -3418,6 +3643,105 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-07",
    "sonBolum": "2026-11-30"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-288672",
+   "tmdbId": 288672,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Aşk ve Gurur",
+   "orijinalAd": "Pride and Prejudice",
+   "yil": "2026",
+   "ozet": "Klasik romanın aslına sadık kalmasına rağmen yeni bir yorum sunan bu uyarlamada Elizabeth Bennet ile Bay Darcy arasındaki ilk yakınlaşmalar, zamanla daha derin bir bağa dönüşür.",
+   "poster": "/jQUMWxCwnoJ38N1tE8PlJjKIzas.jpg",
+   "arkaplan": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "puan": 5.3,
+   "oySayisi": 10,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q133861919",
+   "wiki": {
+    "tr": null,
+    "en": "Pride and Prejudice (2026 TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 83536,
+     "onceki7": 10840,
+     "degisim": 7.706
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-03"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-105009",
+   "tmdbId": 105009,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Tokyo Revengers",
+   "orijinalAd": "東京リベンジャーズ",
+   "yil": "2021",
+   "ozet": "Takemichi Hanagaki, hayatındaki umutsuzluğun mutlak çukurlarına ulaşan bir freelancer. Şimdiye kadar yaşadığı tek kız arkadaşı, Hinata Tachibana, Acımasız Tokyo Manji Çetesi tarafından öldürüldüğünü öğrendi. Ölümünü duyduktan sonraki gün, istasyon platformunda duruyor ve bir insan sürüsü tarafından parçalara itiliyor. Ölmek üzere olduğunu düşünen gözlerini kapattı, ama gözlerini geri açtığında, bir şekilde 12 yıl içinde geri döndü. Şimdi hayatının en iyi günlerini yaşadığını, Takemichi hayatından intikam almaya karar verdi.",
+   "poster": "/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
+   "arkaplan": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+   "turler": [
+    "Animasyon",
+    "Aksiyon & Macera",
+    "Suç",
+    "Dram"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 8.409,
+   "oySayisi": 1392,
+   "platformlar": {
+    "ads": [
+     "Crunchyroll"
+    ],
+    "flatrate": [
+     "Disney Plus",
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q100255568",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-04",
+   "sonBolum": "2026-11-28"
   },
   {
    "goster": true,
@@ -3476,57 +3800,6 @@ SAHNE_GUN({
   {
    "goster": false,
    "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-105009",
-   "tmdbId": 105009,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Tokyo Revengers",
-   "orijinalAd": "東京リベンジャーズ",
-   "yil": "2021",
-   "ozet": "Takemichi Hanagaki, hayatındaki umutsuzluğun mutlak çukurlarına ulaşan bir freelancer. Şimdiye kadar yaşadığı tek kız arkadaşı, Hinata Tachibana, Acımasız Tokyo Manji Çetesi tarafından öldürüldüğünü öğrendi. Ölümünü duyduktan sonraki gün, istasyon platformunda duruyor ve bir insan sürüsü tarafından parçalara itiliyor. Ölmek üzere olduğunu düşünen gözlerini kapattı, ama gözlerini geri açtığında, bir şekilde 12 yıl içinde geri döndü. Şimdi hayatının en iyi günlerini yaşadığını, Takemichi hayatından intikam almaya karar verdi.",
-   "poster": "/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-   "arkaplan": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-   "turler": [
-    "Animasyon",
-    "Aksiyon & Macera",
-    "Suç",
-    "Dram"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 8.409,
-   "oySayisi": 1392,
-   "platformlar": {
-    "ads": [
-     "Crunchyroll"
-    ],
-    "flatrate": [
-     "Disney Plus",
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q100255568",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-05",
-   "sonBolum": "2026-11-28"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-223911",
@@ -3569,52 +3842,6 @@ SAHNE_GUN({
      "onceki7": 550,
      "degisim": 1.187
     },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-06",
-   "sonBolum": "2026-11-29"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-216467",
-   "tmdbId": 216467,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "夜桜さんちの大作戦",
-   "orijinalAd": "夜桜さんちの大作戦",
-   "yil": "2024",
-   "ozet": null,
-   "poster": "/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
-   "arkaplan": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
-   "turler": [
-    "Animasyon",
-    "Komedi",
-    "Aksiyon & Macera"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.507,
-   "oySayisi": 76,
-   "platformlar": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
-   "wikidata": "Q115734787",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-06",
@@ -3666,6 +3893,52 @@ SAHNE_GUN({
      "onceki7": 3007,
      "degisim": 1.084
     },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-06",
+   "sonBolum": "2026-11-29"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-216467",
+   "tmdbId": 216467,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "夜桜さんちの大作戦",
+   "orijinalAd": "夜桜さんちの大作戦",
+   "yil": "2024",
+   "ozet": null,
+   "poster": "/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
+   "arkaplan": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+   "turler": [
+    "Animasyon",
+    "Komedi",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.507,
+   "oySayisi": 76,
+   "platformlar": {
+    "flatrate": [
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q115734787",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-06",
@@ -3764,6 +4037,51 @@ SAHNE_GUN({
      "onceki7": 17250,
      "degisim": 0.826
     },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-10",
+   "sonBolum": "2026-12-03"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-283428",
+   "tmdbId": 283428,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "氷の城壁",
+   "orijinalAd": "氷の城壁",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
+   "arkaplan": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+   "turler": [
+    "Animasyon",
+    "Dram"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 8.669,
+   "oySayisi": 86,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q131984499",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-10",
@@ -3959,6 +4277,50 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-295778",
+   "tmdbId": 295778,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Scrubs",
+   "orijinalAd": "Scrubs",
+   "yil": "2026",
+   "ozet": "J.D. ve Turk, uzun bir aradan sonra ilk kez yeniden birlikte iş başına geçiyor; tıp dünyası değişmiş, stajyerler değişmiş ama aralarındaki sıkı dostluk zamanın sınavını başarıyla geçmiş. Yeni ve eski karakterler, Sacred Heart’ın karmaşasında kahkaha, duygu ve bazı sürprizlerle yollarını buluyor.",
+   "poster": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
+   "arkaplan": "/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+   "turler": [
+    "Komedi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.68,
+   "oySayisi": 139,
+   "platformlar": {
+    "flatrate": [
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q138749439",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-09",
+   "sonBolum": "2026-12-02"
+  },
+  {
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-218347",
@@ -4004,100 +4366,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-10",
    "sonBolum": "2026-12-03"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-283428",
-   "tmdbId": 283428,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "氷の城壁",
-   "orijinalAd": "氷の城壁",
-   "yil": "2026",
-   "ozet": null,
-   "poster": "/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
-   "arkaplan": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-   "turler": [
-    "Animasyon",
-    "Dram"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 8.669,
-   "oySayisi": 86,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q131984499",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-10",
-   "sonBolum": "2026-12-03"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-258742",
-   "tmdbId": 258742,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "All's Fair",
-   "orijinalAd": "All's Fair",
-   "yil": "2025",
-   "ozet": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
-   "poster": "/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
-   "arkaplan": "/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
-   "turler": [
-    "Dram",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 5.136,
-   "oySayisi": 92,
-   "platformlar": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
-   "wikidata": "Q131298819",
-   "wiki": {
-    "tr": null,
-    "en": "All's Fair (2025 TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 31242,
-     "onceki7": 29905,
-     "degisim": 1.045
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-02"
   },
   {
    "goster": true,
@@ -4147,6 +4415,55 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-04",
    "sonBolum": "2026-11-27"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-258742",
+   "tmdbId": 258742,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "All's Fair",
+   "orijinalAd": "All's Fair",
+   "yil": "2025",
+   "ozet": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
+   "poster": "/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
+   "arkaplan": "/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
+   "turler": [
+    "Dram",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 5.136,
+   "oySayisi": 92,
+   "platformlar": {
+    "flatrate": [
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q131298819",
+   "wiki": {
+    "tr": null,
+    "en": "All's Fair (2025 TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 31242,
+     "onceki7": 29905,
+     "degisim": 1.045
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-02"
   },
   {
    "goster": true,
@@ -4249,50 +4566,6 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-295778",
-   "tmdbId": 295778,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Scrubs",
-   "orijinalAd": "Scrubs",
-   "yil": "2026",
-   "ozet": "J.D. ve Turk, uzun bir aradan sonra ilk kez yeniden birlikte iş başına geçiyor; tıp dünyası değişmiş, stajyerler değişmiş ama aralarındaki sıkı dostluk zamanın sınavını başarıyla geçmiş. Yeni ve eski karakterler, Sacred Heart’ın karmaşasında kahkaha, duygu ve bazı sürprizlerle yollarını buluyor.",
-   "poster": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
-   "arkaplan": "/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
-   "turler": [
-    "Komedi"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.692,
-   "oySayisi": 138,
-   "platformlar": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
-   "wikidata": "Q138749439",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-09",
-   "sonBolum": "2026-12-02"
-  },
-  {
-   "goster": true,
-   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-255055",
@@ -4362,7 +4635,7 @@ SAHNE_GUN({
    "ulkeler": [
     "KR"
    ],
-   "puan": 7.635,
+   "puan": 7.6,
    "oySayisi": 126,
    "platformlar": {
     "flatrate": [
@@ -4415,11 +4688,11 @@ SAHNE_GUN({
    "puan": 7.7,
    "oySayisi": 119,
    "platformlar": {
-    "flatrate": [
-     "Netflix",
+    "ads": [
      "Crunchyroll"
     ],
-    "ads": [
+    "flatrate": [
+     "Netflix",
      "Crunchyroll"
     ]
    },
@@ -4532,50 +4805,6 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-17964",
-   "tmdbId": 17964,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "சூப்பர் சிங்கர்",
-   "orijinalAd": "சூப்பர் சிங்கர்",
-   "yil": "2006",
-   "ozet": null,
-   "poster": "/vThkUfJOferJ69yuCCniB7AFRT8.jpg",
-   "arkaplan": "/v7gHGoOMxilXGWt6i9AzXvYw6N4.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "IN"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {
-    "flatrate": [
-     "Sun Nxt"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-11-29"
-  },
-  {
-   "goster": true,
-   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-310209",
@@ -4621,55 +4850,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-09",
    "sonBolum": "2026-12-03"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-247769",
-   "tmdbId": 247769,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "The Great Indian Kapil Show",
-   "orijinalAd": "द ग्रेट इंडियन कपिल शो",
-   "yil": "2024",
-   "ozet": "Komedyen Kapil Sharma; ünlü konukların, müthiş esprilerin ve alametifarikası olan yardımcı oyuncuların yer aldığı kahkaha dolu bu varyete talk show'un sunuculuğunu üstleniyor.",
-   "poster": "/3KMCmGDlYLlJ8zGOhCs6f3FZcnj.jpg",
-   "arkaplan": "/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
-   "turler": [
-    "Talk",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "IN"
-   ],
-   "puan": 7.2,
-   "oySayisi": 20,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q125207918",
-   "wiki": {
-    "tr": null,
-    "en": "The Great Indian Kapil Show"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 6904,
-     "onceki7": 5596,
-     "degisim": 1.234
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-05",
-   "sonBolum": "2026-11-28"
   }
  ]
 });
