@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-12-11",
   "bit": "2026-12-17"
  },
- "uretildi": "2026-12-17T01:57:04+03:00",
+ "uretildi": "2026-12-17T13:51:01+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -92,8 +92,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 6.097,
-   "oySayisi": 160,
+   "puan": 6.115,
+   "oySayisi": 165,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -107,9 +107,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 151257,
-     "onceki7": 12481,
-     "degisim": 12.119
+     "son7": 166270,
+     "onceki7": 14136,
+     "degisim": 11.762
     },
     "trEnOran": null
    },
@@ -142,8 +142,8 @@ SAHNE_GUN({
    "ulkeler": [
     "ES"
    ],
-   "puan": 7.921,
-   "oySayisi": 151,
+   "puan": 7.938,
+   "oySayisi": 160,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -157,9 +157,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 87464,
-     "onceki7": 1282,
-     "degisim": 68.225
+     "son7": 107383,
+     "onceki7": 1480,
+     "degisim": 72.556
     },
     "trEnOran": null
    },
@@ -224,17 +224,16 @@ SAHNE_GUN({
    "orijinalAd": "Eşref Tek",
    "yil": "2026",
    "ozet": "Eşref Tek, Eşref'in suç dünyasına adım attığı ilk yıllara ve Kadir ile kurduğu ittifaka odaklanır. Dizi, Eşref'i gelecekteki hâline dönüştüren geçmişini, seçimlerini ve ilişkilerini anlatır.",
-   "poster": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
-   "arkaplan": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "arkaplan": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
    "turler": [
-    "Aksiyon & Macera",
-    "Suç"
+    "Dram"
    ],
    "ulkeler": [
     "TR"
    ],
-   "puan": 9.2,
-   "oySayisi": 30,
+   "puan": 8.9,
+   "oySayisi": 31,
    "platformlar": {},
    "wikidata": null,
    "wiki": {
@@ -293,9 +292,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3809,
-     "onceki7": 3549,
-     "degisim": 1.073
+     "son7": 3784,
+     "onceki7": 3648,
+     "degisim": 1.037
     },
     "en": null,
     "trEnOran": null
@@ -339,9 +338,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2225,
-     "onceki7": 1666,
-     "degisim": 1.336
+     "son7": 1896,
+     "onceki7": 2040,
+     "degisim": 0.929
     },
     "en": null,
     "trEnOran": null
@@ -385,9 +384,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3039,
-     "onceki7": 3305,
-     "degisim": 0.92
+     "son7": 2994,
+     "onceki7": 3318,
+     "degisim": 0.902
     },
     "en": null,
     "trEnOran": null
@@ -430,9 +429,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3703,
-     "onceki7": 4022,
-     "degisim": 0.921
+     "son7": 3618,
+     "onceki7": 4012,
+     "degisim": 0.902
     },
     "en": null,
     "trEnOran": null
@@ -480,15 +479,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 8926,
-     "onceki7": 8454,
-     "degisim": 1.056
+     "son7": 8695,
+     "onceki7": 8353,
+     "degisim": 1.041
     },
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-09"
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -565,9 +564,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3266,
-     "onceki7": 3568,
-     "degisim": 0.915
+     "son7": 3328,
+     "onceki7": 3500,
+     "degisim": 0.951
     },
     "en": null,
     "trEnOran": null
@@ -614,9 +613,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5546,
-     "onceki7": 7342,
-     "degisim": 0.755
+     "son7": 5663,
+     "onceki7": 7363,
+     "degisim": 0.769
     },
     "en": null,
     "trEnOran": null
@@ -659,9 +658,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2911,
-     "onceki7": 2923,
-     "degisim": 0.996
+     "son7": 3033,
+     "onceki7": 2839,
+     "degisim": 1.068
     },
     "en": null,
     "trEnOran": null
@@ -705,9 +704,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 4857,
-     "onceki7": 4902,
-     "degisim": 0.991
+     "son7": 4905,
+     "onceki7": 4820,
+     "degisim": 1.018
     },
     "en": null,
     "trEnOran": null
@@ -795,9 +794,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3016,
-     "onceki7": 2642,
-     "degisim": 1.142
+     "son7": 3022,
+     "onceki7": 2626,
+     "degisim": 1.151
     },
     "en": null,
     "trEnOran": null
@@ -830,8 +829,8 @@ SAHNE_GUN({
    "ulkeler": [
     "TR"
    ],
-   "puan": 6.0,
-   "oySayisi": 3,
+   "puan": 6.25,
+   "oySayisi": 4,
    "platformlar": {},
    "wikidata": null,
    "wiki": {
@@ -882,9 +881,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 1422,
-     "onceki7": 1239,
-     "degisim": 1.148
+     "son7": 1108,
+     "onceki7": 1542,
+     "degisim": 0.719
     },
     "en": null,
     "trEnOran": null
@@ -928,9 +927,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 1557,
-     "onceki7": 1725,
-     "degisim": 0.903
+     "son7": 1499,
+     "onceki7": 1751,
+     "degisim": 0.856
     },
     "en": null,
     "trEnOran": null
@@ -1060,8 +1059,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-15"
+   "sonrakiBolum": "2026-12-17",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -1146,9 +1145,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5186,
-     "onceki7": 5745,
-     "degisim": 0.903
+     "son7": 5800,
+     "onceki7": 5249,
+     "degisim": 1.105
     },
     "en": null,
     "trEnOran": null
@@ -1234,9 +1233,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2334,
+     "son7": 2368,
      "onceki7": 2901,
-     "degisim": 0.805
+     "degisim": 0.816
     },
     "en": null,
     "trEnOran": null
@@ -1445,8 +1444,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-15"
+   "sonrakiBolum": "2026-12-17",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -1575,6 +1574,47 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-320759",
+   "tmdbId": 320759,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Sonra Gözler Görür",
+   "orijinalAd": "Sonra Gözler Görür",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+   "arkaplan": "/92yCmj5Bh73tKb4EUUkbk6y2EyS.jpg",
+   "turler": [
+    "Dram",
+    "Suç"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-17",
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-340683",
    "tmdbId": 340683,
    "tur": "dizi",
@@ -1688,7 +1728,7 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": null,
-   "sonBolum": "2026-12-09"
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": false,
@@ -1728,49 +1768,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-320759",
-   "tmdbId": 320759,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Sonra Gözler Görür",
-   "orijinalAd": "Sonra Gözler Görür",
-   "yil": "2026",
-   "ozet": null,
-   "poster": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-   "arkaplan": "/92yCmj5Bh73tKb4EUUkbk6y2EyS.jpg",
-   "turler": [
-    "Dram",
-    "Suç"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-17",
-   "sonBolum": null
+   "sonrakiBolum": "2026-12-19",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -2062,8 +2061,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-10"
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -2145,16 +2144,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 151,
-     "onceki7": 164,
-     "degisim": 0.921
+     "son7": 160,
+     "onceki7": 140,
+     "degisim": 1.143
     },
     "en": {
-     "son7": 35876,
-     "onceki7": 34134,
-     "degisim": 1.051
+     "son7": 36038,
+     "onceki7": 33933,
+     "degisim": 1.062
     },
-    "trEnOran": 0.0042
+    "trEnOran": 0.0044
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
@@ -2197,16 +2196,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 23,
-     "onceki7": 39,
-     "degisim": 0.59
+     "son7": 26,
+     "onceki7": 37,
+     "degisim": 0.703
     },
     "en": {
-     "son7": 3616,
-     "onceki7": 3116,
-     "degisim": 1.16
+     "son7": 3675,
+     "onceki7": 3076,
+     "degisim": 1.195
     },
-    "trEnOran": 0.0064
+    "trEnOran": 0.0071
    },
    "sonrakiBolum": "2026-12-21",
    "sonBolum": "2026-12-14"
@@ -2251,9 +2250,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 12606,
-     "onceki7": 13583,
-     "degisim": 0.928
+     "son7": 12435,
+     "onceki7": 13323,
+     "degisim": 0.933
     },
     "trEnOran": null
    },
@@ -2286,8 +2285,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.318,
-   "oySayisi": 3015,
+   "puan": 8.317,
+   "oySayisi": 3016,
    "platformlar": {
     "buy": [
      "Amazon Video"
@@ -2304,9 +2303,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 89580,
-     "onceki7": 78372,
-     "degisim": 1.143
+     "son7": 91513,
+     "onceki7": 78833,
+     "degisim": 1.161
     },
     "trEnOran": null
    },
@@ -2340,7 +2339,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.4,
-   "oySayisi": 2385,
+   "oySayisi": 2386,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -2353,14 +2352,14 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 38,
-     "onceki7": 173,
-     "degisim": 0.22
+     "son7": 34,
+     "onceki7": 100,
+     "degisim": 0.34
     },
     "en": {
-     "son7": 152968,
-     "onceki7": 82829,
-     "degisim": 1.847
+     "son7": 142927,
+     "onceki7": 107190,
+     "degisim": 1.333
     },
     "trEnOran": 0.0002
    },
@@ -2394,8 +2393,8 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 8.0,
-   "oySayisi": 808,
+   "puan": 8.02,
+   "oySayisi": 809,
    "platformlar": {
     "flatrate": [
      "Crunchyroll"
@@ -2409,14 +2408,67 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 1569,
-     "onceki7": 1815,
-     "degisim": 0.864
+     "son7": 1556,
+     "onceki7": 1749,
+     "degisim": 0.89
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-19",
    "sonBolum": "2026-12-12"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-220542",
+   "tmdbId": 220542,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "The Apothecary Diaries",
+   "orijinalAd": "薬屋のひとりごと",
+   "yil": "2023",
+   "ozet": "Maomao, eczacı olan babasıyla huzurlu bir hayat yaşıyordu. Ta ki bir gün saraya adi bir hizmetçi olarak satılana kadar. Ancak kraliyet ailesinin arasında uyumlu bir hayat yaşamaya uygun değildi. Bu yüzden imparatorluk varisleri hastalandığında, öne atılmaya ve bir tedavi bulmaya karar verir. Bu, onu terfi ettiren yakışıklı hadım ağası Jinşi'nin dikkatini çeker. Şimdiyse tıbbi gizemleri çözerek ismini duyuruyor",
+   "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
+   "arkaplan": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+   "turler": [
+    "Animasyon",
+    "Gizem",
+    "Dram"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 8.677,
+   "oySayisi": 733,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ],
+    "ads": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q116787865",
+   "wiki": {
+    "tr": null,
+    "en": "The Apothecary Diaries (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 11014,
+     "onceki7": 10155,
+     "degisim": 1.085
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-18",
+   "sonBolum": "2026-12-11"
   },
   {
    "goster": true,
@@ -2458,16 +2510,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 22,
-     "onceki7": 15,
-     "degisim": 1.467
+     "son7": 24,
+     "onceki7": 14,
+     "degisim": 1.714
     },
     "en": {
-     "son7": 1952,
-     "onceki7": 1607,
-     "degisim": 1.215
+     "son7": 2029,
+     "onceki7": 1545,
+     "degisim": 1.313
     },
-    "trEnOran": 0.0113
+    "trEnOran": 0.0118
    },
    "sonrakiBolum": "2026-12-22",
    "sonBolum": "2026-12-15"
@@ -2510,16 +2562,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 48,
-     "onceki7": 71,
-     "degisim": 0.676
+     "son7": 49,
+     "onceki7": 62,
+     "degisim": 0.79
     },
     "en": {
-     "son7": 2320,
-     "onceki7": 2373,
-     "degisim": 0.978
+     "son7": 2318,
+     "onceki7": 2315,
+     "degisim": 1.001
     },
-    "trEnOran": 0.0207
+    "trEnOran": 0.0211
    },
    "sonrakiBolum": "2026-12-18",
    "sonBolum": "2026-12-11"
@@ -2565,67 +2617,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 13811,
-     "onceki7": 13687,
-     "degisim": 1.009
+     "son7": 13855,
+     "onceki7": 13659,
+     "degisim": 1.014
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-25",
    "sonBolum": "2026-12-14"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-220542",
-   "tmdbId": 220542,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "The Apothecary Diaries",
-   "orijinalAd": "薬屋のひとりごと",
-   "yil": "2023",
-   "ozet": "Maomao, eczacı olan babasıyla huzurlu bir hayat yaşıyordu. Ta ki bir gün saraya adi bir hizmetçi olarak satılana kadar. Ancak kraliyet ailesinin arasında uyumlu bir hayat yaşamaya uygun değildi. Bu yüzden imparatorluk varisleri hastalandığında, öne atılmaya ve bir tedavi bulmaya karar verir. Bu, onu terfi ettiren yakışıklı hadım ağası Jinşi'nin dikkatini çeker. Şimdiyse tıbbi gizemleri çözerek ismini duyuruyor",
-   "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
-   "arkaplan": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "turler": [
-    "Animasyon",
-    "Gizem",
-    "Dram"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 8.676,
-   "oySayisi": 732,
-   "platformlar": {
-    "ads": [
-     "Crunchyroll"
-    ],
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q116787865",
-   "wiki": {
-    "tr": null,
-    "en": "The Apothecary Diaries (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 11148,
-     "onceki7": 9920,
-     "degisim": 1.124
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-18",
-   "sonBolum": "2026-12-11"
   },
   {
    "goster": true,
@@ -2667,9 +2666,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 142160,
-     "onceki7": 140384,
-     "degisim": 1.013
+     "son7": 144677,
+     "onceki7": 138921,
+     "degisim": 1.041
     },
     "trEnOran": null
    },
@@ -2702,8 +2701,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.547,
-   "oySayisi": 823,
+   "puan": 8.546,
+   "oySayisi": 824,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2716,16 +2715,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 252,
-     "onceki7": 392,
-     "degisim": 0.643
+     "son7": 260,
+     "onceki7": 362,
+     "degisim": 0.718
     },
     "en": {
-     "son7": 91256,
-     "onceki7": 94597,
-     "degisim": 0.965
+     "son7": 90660,
+     "onceki7": 95488,
+     "degisim": 0.949
     },
-    "trEnOran": 0.0028
+    "trEnOran": 0.0029
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
@@ -2757,8 +2756,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.276,
-   "oySayisi": 915,
+   "puan": 7.281,
+   "oySayisi": 917,
    "platformlar": {
     "flatrate": [
      "Netflix",
@@ -2773,9 +2772,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 158815,
-     "onceki7": 115239,
-     "degisim": 1.378
+     "son7": 159627,
+     "onceki7": 115204,
+     "degisim": 1.386
     },
     "trEnOran": null
    },
@@ -2822,9 +2821,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 61878,
-     "onceki7": 76459,
-     "degisim": 0.809
+     "son7": 60081,
+     "onceki7": 74633,
+     "degisim": 0.805
     },
     "trEnOran": null
    },
@@ -2900,7 +2899,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 6.847,
-   "oySayisi": 352,
+   "oySayisi": 353,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2914,9 +2913,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 12174,
-     "onceki7": 13243,
-     "degisim": 0.919
+     "son7": 12241,
+     "onceki7": 13092,
+     "degisim": 0.935
     },
     "trEnOran": null
    },
@@ -2962,9 +2961,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 78265,
-     "onceki7": 9767,
-     "degisim": 8.013
+     "son7": 86490,
+     "onceki7": 9808,
+     "degisim": 8.818
     },
     "trEnOran": null
    },
@@ -2996,7 +2995,7 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.432,
+   "puan": 7.4,
    "oySayisi": 1101,
    "platformlar": {
     "flatrate": [
@@ -3011,9 +3010,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 91365,
-     "onceki7": 102411,
-     "degisim": 0.892
+     "son7": 89041,
+     "onceki7": 100883,
+     "degisim": 0.883
     },
     "trEnOran": null
    },
@@ -3092,8 +3091,8 @@ SAHNE_GUN({
    "ulkeler": [
     "GB"
    ],
-   "puan": 7.265,
-   "oySayisi": 298,
+   "puan": 7.268,
+   "oySayisi": 299,
    "platformlar": {
     "flatrate": [
      "TV+",
@@ -3108,16 +3107,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 47,
-     "onceki7": 34,
-     "degisim": 1.382
+     "son7": 45,
+     "onceki7": 40,
+     "degisim": 1.125
     },
     "en": {
-     "son7": 128897,
-     "onceki7": 81636,
-     "degisim": 1.579
+     "son7": 135650,
+     "onceki7": 93553,
+     "degisim": 1.45
     },
-    "trEnOran": 0.0004
+    "trEnOran": 0.0003
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-15"
@@ -3163,9 +3162,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 568,
-     "onceki7": 613,
-     "degisim": 0.927
+     "son7": 555,
+     "onceki7": 601,
+     "degisim": 0.923
     },
     "trEnOran": null
    },
@@ -3213,9 +3212,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 141341,
-     "onceki7": 138084,
-     "degisim": 1.024
+     "son7": 141003,
+     "onceki7": 138417,
+     "degisim": 1.019
     },
     "trEnOran": null
    },
@@ -3252,11 +3251,11 @@ SAHNE_GUN({
    "puan": 8.403,
    "oySayisi": 1396,
    "platformlar": {
-    "flatrate": [
-     "Disney Plus",
+    "ads": [
      "Crunchyroll"
     ],
-    "ads": [
+    "flatrate": [
+     "Disney Plus",
      "Crunchyroll"
     ]
    },
@@ -3315,16 +3314,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 53,
-     "onceki7": 77,
-     "degisim": 0.688
+     "son7": 49,
+     "onceki7": 81,
+     "degisim": 0.605
     },
     "en": {
-     "son7": 19970,
-     "onceki7": 10219,
-     "degisim": 1.954
+     "son7": 18938,
+     "onceki7": 13230,
+     "degisim": 1.431
     },
-    "trEnOran": 0.0027
+    "trEnOran": 0.0026
    },
    "sonrakiBolum": "2026-12-21",
    "sonBolum": "2026-12-15"
@@ -3371,9 +3370,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 3012,
-     "onceki7": 2973,
-     "degisim": 1.013
+     "son7": 3081,
+     "onceki7": 2923,
+     "degisim": 1.054
     },
     "trEnOran": null
    },
@@ -3420,9 +3419,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 11943,
-     "onceki7": 11219,
-     "degisim": 1.065
+     "son7": 11899,
+     "onceki7": 11322,
+     "degisim": 1.051
     },
     "trEnOran": null
    },
@@ -3468,9 +3467,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 3065,
-     "onceki7": 3225,
-     "degisim": 0.95
+     "son7": 3092,
+     "onceki7": 3214,
+     "degisim": 0.962
     },
     "trEnOran": null
    },
@@ -3605,19 +3604,68 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 116,
-     "onceki7": 196,
-     "degisim": 0.592
+     "son7": 105,
+     "onceki7": 187,
+     "degisim": 0.561
     },
     "en": {
-     "son7": 26152,
-     "onceki7": 7717,
-     "degisim": 3.389
+     "son7": 24134,
+     "onceki7": 12687,
+     "degisim": 1.902
     },
     "trEnOran": 0.0044
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-09"
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-258862",
+   "tmdbId": 258862,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Kutsal Mücevher",
+   "orijinalAd": "신의 구슬",
+   "yil": "2026",
+   "ozet": "1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
+   "poster": "/39R1XzpNJNWNqyMQ5c1N4TfHgKG.jpg",
+   "arkaplan": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+   "turler": [
+    "Dram",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 6.5,
+   "oySayisi": 8,
+   "platformlar": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ]
+   },
+   "wikidata": "Q131443249",
+   "wiki": {
+    "tr": null,
+    "en": "Sacred Jewel"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 2824,
+     "onceki7": 3194,
+     "degisim": 0.884
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-19",
+   "sonBolum": "2026-12-13"
   },
   {
    "goster": true,
@@ -3660,68 +3708,19 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 35,
+     "son7": 36,
      "onceki7": 19,
-     "degisim": 1.842
+     "degisim": 1.895
     },
     "en": {
-     "son7": 4692,
-     "onceki7": 5524,
-     "degisim": 0.849
+     "son7": 4530,
+     "onceki7": 5274,
+     "degisim": 0.859
     },
-    "trEnOran": 0.0075
+    "trEnOran": 0.0079
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-09"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-258862",
-   "tmdbId": 258862,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Kutsal Mücevher",
-   "orijinalAd": "신의 구슬",
-   "yil": "2026",
-   "ozet": "1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
-   "poster": "/39R1XzpNJNWNqyMQ5c1N4TfHgKG.jpg",
-   "arkaplan": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-   "turler": [
-    "Dram",
-    "Aksiyon & Macera"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "puan": 6.5,
-   "oySayisi": 8,
-   "platformlar": {
-    "flatrate": [
-     "Amazon Prime Video"
-    ]
-   },
-   "wikidata": "Q131443249",
-   "wiki": {
-    "tr": null,
-    "en": "Sacred Jewel"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 2959,
-     "onceki7": 2866,
-     "degisim": 1.032
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-19",
-   "sonBolum": "2026-12-13"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -3748,7 +3747,7 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.775,
+   "puan": 7.8,
    "oySayisi": 71,
    "platformlar": {
     "flatrate": [
@@ -3763,113 +3762,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 33317,
-     "onceki7": 35362,
-     "degisim": 0.942
+     "son7": 33088,
+     "onceki7": 35295,
+     "degisim": 0.937
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-18",
    "sonBolum": "2026-12-11"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-254630",
-   "tmdbId": 254630,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "12 12 12",
-   "orijinalAd": "12 12 12",
-   "yil": "2026",
-   "ozet": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-   "poster": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-   "arkaplan": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-   "turler": [
-    "Aksiyon & Macera",
-    "Suç",
-    "Dram"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 6.0,
-   "oySayisi": 52,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q134719215",
-   "wiki": {
-    "tr": null,
-    "en": "12 12 12"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 46861,
-     "onceki7": 47198,
-     "degisim": 0.993
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-17",
-   "sonBolum": "2026-12-10"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-248830",
-   "tmdbId": 248830,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Oyuna Devam",
-   "orijinalAd": "Stick",
-   "yil": "2025",
-   "ozet": "Pryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
-   "poster": "/zxNo7GKGz3ejzIAQMvFUsckyvec.jpg",
-   "arkaplan": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-   "turler": [
-    "Komedi",
-    "Dram"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.4,
-   "oySayisi": 159,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q130342169",
-   "wiki": {
-    "tr": null,
-    "en": "Stick (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 37006,
-     "onceki7": 37535,
-     "degisim": 0.986
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-22",
-   "sonBolum": "2026-12-15"
   },
   {
    "goster": false,
@@ -3921,6 +3821,105 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
+   "id": "dizi-254630",
+   "tmdbId": 254630,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "12 12 12",
+   "orijinalAd": "12 12 12",
+   "yil": "2026",
+   "ozet": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
+   "poster": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "arkaplan": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "turler": [
+    "Aksiyon & Macera",
+    "Suç",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 6.0,
+   "oySayisi": 52,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q134719215",
+   "wiki": {
+    "tr": null,
+    "en": "12 12 12"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 47660,
+     "onceki7": 46065,
+     "degisim": 1.035
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-17",
+   "sonBolum": "2026-12-10"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-248830",
+   "tmdbId": 248830,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Oyuna Devam",
+   "orijinalAd": "Stick",
+   "yil": "2025",
+   "ozet": "Pryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
+   "poster": "/zxNo7GKGz3ejzIAQMvFUsckyvec.jpg",
+   "arkaplan": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+   "turler": [
+    "Komedi",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.378,
+   "oySayisi": 160,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q130342169",
+   "wiki": {
+    "tr": null,
+    "en": "Stick (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 39356,
+     "onceki7": 37435,
+     "degisim": 1.051
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-22",
+   "sonBolum": "2026-12-15"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
    "id": "dizi-289560",
    "tmdbId": 289560,
    "tur": "dizi",
@@ -3941,8 +3940,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.3,
-   "oySayisi": 145,
+   "puan": 8.298,
+   "oySayisi": 146,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -3956,9 +3955,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 13127,
-     "onceki7": 12422,
-     "degisim": 1.057
+     "son7": 13777,
+     "onceki7": 12352,
+     "degisim": 1.115
     },
     "trEnOran": null
    },
@@ -4039,11 +4038,11 @@ SAHNE_GUN({
    "puan": 7.667,
    "oySayisi": 123,
    "platformlar": {
-    "ads": [
-     "Crunchyroll"
-    ],
     "flatrate": [
      "Netflix",
+     "Crunchyroll"
+    ],
+    "ads": [
      "Crunchyroll"
     ]
    },
@@ -4059,101 +4058,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-18",
    "sonBolum": "2026-12-11"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-274660",
-   "tmdbId": 274660,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "The Melody of Love",
-   "orijinalAd": "古乐风华录",
-   "yil": "2026",
-   "ozet": "Gözlerden uzak yaşayan efsanevi müzisyen Yue Yangyang ile gizli bir müzik ruhu olan Shao Yi, kutsal müzik ruhlarını bir araya getirme arayışında beklenmedik müttefikler haline gelirler. Rekabetlerle yüzleşip sırları açığa çıkarırken, çıktıkları bu yolculuk, ilahi notalara ait efsanevi ezgileri gün yüzüne çıkarır.",
-   "poster": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
-   "arkaplan": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-   "turler": [
-    "Dram",
-    "Bilim Kurgu & Fantazi"
-   ],
-   "ulkeler": [
-    "CN"
-   ],
-   "puan": 6.0,
-   "oySayisi": 5,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-312359",
-   "tmdbId": 312359,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "ドラゴンボール超 ビルス",
-   "orijinalAd": "ドラゴンボール超 ビルス",
-   "yil": "2026",
-   "ozet": null,
-   "poster": "/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-   "arkaplan": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-   "turler": [
-    "Animasyon",
-    "Aksiyon & Macera",
-    "Bilim Kurgu & Fantazi"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 9.61,
-   "oySayisi": 447,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q137883816",
-   "wiki": {
-    "tr": null,
-    "en": "Dragon Ball Super: Beerus"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 12687,
-     "onceki7": 15468,
-     "degisim": 0.82
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
   },
   {
    "goster": false,
@@ -4203,51 +4107,97 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-253391",
-   "tmdbId": 253391,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-274660",
+   "tmdbId": 274660,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "Sheriff Country",
-   "orijinalAd": "Sheriff Country",
-   "yil": "2025",
-   "ozet": "Küçük bir Kaliforniya kasabasının şerifi olan Mickey Fox, hem ailesini hem de kasabanın çürümüş düzenini ayakta tutmaya çalışıyor. Karanlık suçlar, açığa çıkan sırlar ve Mickey'nin kendi içindeki hesaplaşması, onu sadece görevini değil kimliğini de sorgulamaya itiyor.",
-   "poster": "/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-   "arkaplan": "/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+   "ad": "The Melody of Love",
+   "orijinalAd": "古乐风华录",
+   "yil": "2026",
+   "ozet": "Gözlerden uzak yaşayan efsanevi müzisyen Yue Yangyang ile gizli bir müzik ruhu olan Shao Yi, kutsal müzik ruhlarını bir araya getirme arayışında beklenmedik müttefikler haline gelirler. Rekabetlerle yüzleşip sırları açığa çıkarırken, çıktıkları bu yolculuk, ilahi notalara ait efsanevi ezgileri gün yüzüne çıkarır.",
+   "poster": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
+   "arkaplan": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
    "turler": [
     "Dram",
-    "Suç"
+    "Bilim Kurgu & Fantazi"
    ],
    "ulkeler": [
-    "US"
+    "CN"
    ],
-   "puan": 7.3,
-   "oySayisi": 67,
+   "puan": 6.0,
+   "oySayisi": 5,
    "platformlar": {
     "flatrate": [
-     "TOD TV"
+     "Netflix"
     ]
    },
-   "wikidata": "Q125920386",
+   "wikidata": null,
    "wiki": {
     "tr": null,
-    "en": "Sheriff Country"
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-17",
+   "sonBolum": "2026-12-16"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-312359",
+   "tmdbId": 312359,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "ドラゴンボール超 ビルス",
+   "orijinalAd": "ドラゴンボール超 ビルス",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+   "arkaplan": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+   "turler": [
+    "Animasyon",
+    "Aksiyon & Macera",
+    "Bilim Kurgu & Fantazi"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 9.6,
+   "oySayisi": 447,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q137883816",
+   "wiki": {
+    "tr": null,
+    "en": "Dragon Ball Super: Beerus"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 14680,
-     "onceki7": 10945,
-     "degisim": 1.341
+     "son7": 12532,
+     "onceki7": 15297,
+     "degisim": 0.819
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-18",
-   "sonBolum": "2026-12-11"
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
   },
   {
    "goster": true,
@@ -4298,6 +4248,55 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
+   "id": "dizi-253391",
+   "tmdbId": 253391,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Sheriff Country",
+   "orijinalAd": "Sheriff Country",
+   "yil": "2025",
+   "ozet": "Küçük bir Kaliforniya kasabasının şerifi olan Mickey Fox, hem ailesini hem de kasabanın çürümüş düzenini ayakta tutmaya çalışıyor. Karanlık suçlar, açığa çıkan sırlar ve Mickey'nin kendi içindeki hesaplaşması, onu sadece görevini değil kimliğini de sorgulamaya itiyor.",
+   "poster": "/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+   "arkaplan": "/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+   "turler": [
+    "Dram",
+    "Suç"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.3,
+   "oySayisi": 67,
+   "platformlar": {
+    "flatrate": [
+     "TOD TV"
+    ]
+   },
+   "wikidata": "Q125920386",
+   "wiki": {
+    "tr": null,
+    "en": "Sheriff Country"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 15272,
+     "onceki7": 10944,
+     "degisim": 1.395
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-18",
+   "sonBolum": "2026-12-11"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
    "id": "dizi-218347",
    "tmdbId": 218347,
    "tur": "dizi",
@@ -4333,8 +4332,8 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 28335,
-     "onceki7": 46242,
+     "son7": 26795,
+     "onceki7": 43718,
      "degisim": 0.613
     },
     "trEnOran": null
@@ -4385,9 +4384,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 2771,
-     "onceki7": 3113,
-     "degisim": 0.89
+     "son7": 2794,
+     "onceki7": 3055,
+     "degisim": 0.915
     },
     "trEnOran": null
    },
@@ -4434,9 +4433,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 15040,
-     "onceki7": 11008,
-     "degisim": 1.366
+     "son7": 15351,
+     "onceki7": 11086,
+     "degisim": 1.385
     },
     "trEnOran": null
    },
@@ -4486,9 +4485,9 @@ SAHNE_GUN({
      "degisim": 2.0
     },
     "en": {
-     "son7": 1108,
-     "onceki7": 933,
-     "degisim": 1.188
+     "son7": 1136,
+     "onceki7": 903,
+     "degisim": 1.258
     },
     "trEnOran": 0.0018
    },
@@ -4538,9 +4537,9 @@ SAHNE_GUN({
      "degisim": 0.0
     },
     "en": {
-     "son7": 5274,
-     "onceki7": 5410,
-     "degisim": 0.975
+     "son7": 5262,
+     "onceki7": 5405,
+     "degisim": 0.974
     },
     "trEnOran": 0.0
    },
@@ -4587,9 +4586,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 5138,
-     "onceki7": 5800,
-     "degisim": 0.886
+     "son7": 5212,
+     "onceki7": 5610,
+     "degisim": 0.929
     },
     "trEnOran": null
    },
@@ -4635,64 +4634,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 23543,
-     "onceki7": 18956,
-     "degisim": 1.242
+     "son7": 22033,
+     "onceki7": 22353,
+     "degisim": 0.986
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-19",
    "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-273801",
-   "tmdbId": 273801,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Florida işte bu,  Adamım",
-   "orijinalAd": "It's Florida, Man.",
-   "yil": "2024",
-   "ozet": "Gerçek hikayeler. Gerçekten aptalca.\n\nBu saygısız gece geç saatlerde yayınlanan komedi dizisi, Güneşli Eyalet'in inanılmaz, manşetlerden fırlamış hikayelerini hayata geçiriyor. Sıradan Floridalılarla yapılan röportajlar ve değişen oyuncu ve komedyen kadrosunun yer aldığı eğlenceli canlandırmalar içeren bu komik ve sıra dışı dizi, viral olan, tuhaf ve garip olaylara ışık tutuyor.",
-   "poster": "/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
-   "arkaplan": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-   "turler": [
-    "Komedi",
-    "Dram"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 5.5,
-   "oySayisi": 24,
-   "platformlar": {
-    "flatrate": [
-     "TV+",
-     "HBO Max"
-    ]
-   },
-   "wikidata": "Q131366836",
-   "wiki": {
-    "tr": null,
-    "en": "It's Florida, Man"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 11933,
-     "onceki7": 11309,
-     "degisim": 1.055
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-18",
-   "sonBolum": "2026-12-11"
   },
   {
    "goster": false,
@@ -4740,6 +4689,56 @@ SAHNE_GUN({
    "sonBolum": "2026-12-15"
   },
   {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-273801",
+   "tmdbId": 273801,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Florida işte bu,  Adamım",
+   "orijinalAd": "It's Florida, Man.",
+   "yil": "2024",
+   "ozet": "Gerçek hikayeler. Gerçekten aptalca.\n\nBu saygısız gece geç saatlerde yayınlanan komedi dizisi, Güneşli Eyalet'in inanılmaz, manşetlerden fırlamış hikayelerini hayata geçiriyor. Sıradan Floridalılarla yapılan röportajlar ve değişen oyuncu ve komedyen kadrosunun yer aldığı eğlenceli canlandırmalar içeren bu komik ve sıra dışı dizi, viral olan, tuhaf ve garip olaylara ışık tutuyor.",
+   "poster": "/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+   "arkaplan": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+   "turler": [
+    "Komedi",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 5.5,
+   "oySayisi": 24,
+   "platformlar": {
+    "flatrate": [
+     "TV+",
+     "HBO Max"
+    ]
+   },
+   "wikidata": "Q131366836",
+   "wiki": {
+    "tr": null,
+    "en": "It's Florida, Man"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 10936,
+     "onceki7": 12973,
+     "degisim": 0.843
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-18",
+   "sonBolum": "2026-12-11"
+  },
+  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": false,
@@ -4764,8 +4763,8 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 7.5,
-   "oySayisi": 8,
+   "puan": 7.556,
+   "oySayisi": 9,
    "platformlar": {
     "flatrate": [
      "Crunchyroll"
@@ -4854,8 +4853,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.3,
-   "oySayisi": 261,
+   "puan": 7.281,
+   "oySayisi": 265,
    "platformlar": {
     "flatrate": [
      "Amazon Prime Video"
@@ -4868,19 +4867,19 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 38,
-     "onceki7": 93,
-     "degisim": 0.409
+     "son7": 64,
+     "onceki7": 99,
+     "degisim": 0.646
     },
     "en": {
-     "son7": 8225,
-     "onceki7": 5357,
-     "degisim": 1.535
+     "son7": 12613,
+     "onceki7": 5741,
+     "degisim": 2.197
     },
-    "trEnOran": 0.0046
+    "trEnOran": 0.0051
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-02-25"
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
   },
   {
    "goster": false,
@@ -4925,8 +4924,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-16",
-   "sonBolum": "2026-12-09"
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
   }
  ]
 });
