@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-12-13",
   "bit": "2026-12-19"
  },
- "uretildi": "2026-12-19T12:54:58+03:00",
+ "uretildi": "2026-12-19T18:24:33+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -20,11 +20,11 @@ SAHNE_GUN({
   "toplam": 102,
   "turk": 43,
   "yabanci": 59,
-  "gosterilen": 84,
-  "anime": 17,
-  "wikiEslesen": 56,
-  "ilgiVerisiOlan": 56,
-  "platformBilinen": 68
+  "gosterilen": 85,
+  "anime": 16,
+  "wikiEslesen": 55,
+  "ilgiVerisiOlan": 55,
+  "platformBilinen": 69
  },
  "hatalar": [],
  "yapimlar": [
@@ -55,9 +55,13 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.962,
-   "oySayisi": 52,
-   "platformlar": {},
+   "puan": 8.0,
+   "oySayisi": 60,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
    "wikidata": "Q126722991",
    "wiki": {
     "tr": null,
@@ -100,8 +104,8 @@ SAHNE_GUN({
    "ulkeler": [
     "IN"
    ],
-   "puan": 3.2,
-   "oySayisi": 8,
+   "puan": 2.944,
+   "oySayisi": 9,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -170,6 +174,50 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": true,
+   "id": "film-1619544",
+   "tmdbId": 1619544,
+   "tur": "film",
+   "koken": "yabanci",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "Berbat Bir Doğum Günü",
+   "orijinalAd": "Felicidades",
+   "yil": "2026",
+   "ozet": "Evlilik sorunları ve iptal edilen doğum günüyle boğuşan bir çift, aralarında bir medyumun da olduğu beklenmedik misafirlerin gelişiyle tüm sırların ortaya dökülmesine tanık olur.",
+   "poster": "/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+   "arkaplan": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+   "turler": [
+    "Komedi"
+   ],
+   "ulkeler": [
+    "AR"
+   ],
+   "puan": 6.75,
+   "oySayisi": 4,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q142315555",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
    "id": "film-1831555",
    "tmdbId": 1831555,
    "tur": "film",
@@ -189,8 +237,8 @@ SAHNE_GUN({
    "ulkeler": [
     "GB"
    ],
-   "puan": 6.3,
-   "oySayisi": 6,
+   "puan": 6.429,
+   "oySayisi": 7,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -234,7 +282,7 @@ SAHNE_GUN({
    "ulkeler": [
     "TR"
    ],
-   "puan": 8.743,
+   "puan": 8.7,
    "oySayisi": 35,
    "platformlar": {
     "flatrate": [
@@ -402,6 +450,47 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-306118",
+   "tmdbId": 306118,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Arafta season 2",
+   "orijinalAd": "Arafta season 2",
+   "yil": "2025",
+   "ozet": null,
+   "poster": "/2VmcX0Cb4suECDLQG0Xc3fTZIDl.jpg",
+   "arkaplan": "/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
+   "turler": [
+    "Dram",
+    "Aile"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 9.1,
+   "oySayisi": 27,
+   "platformlar": {},
+   "wikidata": "Q138012917",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-309328",
@@ -452,47 +541,6 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-306118",
-   "tmdbId": 306118,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Arafta season 2",
-   "orijinalAd": "Arafta season 2",
-   "yil": "2025",
-   "ozet": null,
-   "poster": "/2VmcX0Cb4suECDLQG0Xc3fTZIDl.jpg",
-   "arkaplan": "/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
-   "turler": [
-    "Dram",
-    "Aile"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 9.1,
-   "oySayisi": 27,
-   "platformlar": {},
-   "wikidata": "Q138012917",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-14"
-  },
-  {
-   "goster": true,
-   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-300388",
@@ -533,6 +581,98 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-19",
    "sonBolum": "2026-12-12"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-320759",
+   "tmdbId": 320759,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi",
+    "yabanci-dizi"
+   ],
+   "ad": "Sonra Gözler Görür",
+   "orijinalAd": "Sonra Gözler Görür",
+   "yil": "2026",
+   "ozet": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
+   "poster": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+   "arkaplan": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+   "turler": [
+    "Dram",
+    "Gizem",
+    "Suç"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 6.0,
+   "oySayisi": 4,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-17"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-246621",
+   "tmdbId": 246621,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Mehmed: Fetihler Sultanı",
+   "orijinalAd": "Mehmed: Fetihler Sultanı",
+   "yil": "2024",
+   "ozet": "Tarihin akışını değiştiren büyük lider Sultan Mehmed'in mücadelesi ve yaşadığı dönemin atmosferiyle büyülenmeye hazır olun!",
+   "poster": "/A8fHgHmcEQU1UcOcXhW3NXtwwcZ.jpg",
+   "arkaplan": "/bJxf4Y8UKOBsWoE3gB6N0hfB04G.jpg",
+   "turler": [
+    "Savaş & Politik",
+    "Dram"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 8.2,
+   "oySayisi": 22,
+   "platformlar": {},
+   "wikidata": "Q126476555",
+   "wiki": {
+    "tr": "Mehmed: Fetihler Sultanı",
+    "en": "Mehmed: Fetihler Sultanı"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 3131,
+     "onceki7": 2840,
+     "degisim": 1.102
+    },
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-15"
   },
   {
    "goster": true,
@@ -582,51 +722,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-246621",
-   "tmdbId": 246621,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Mehmed: Fetihler Sultanı",
-   "orijinalAd": "Mehmed: Fetihler Sultanı",
-   "yil": "2024",
-   "ozet": "Tarihin akışını değiştiren büyük lider Sultan Mehmed'in mücadelesi ve yaşadığı dönemin atmosferiyle büyülenmeye hazır olun!",
-   "poster": "/A8fHgHmcEQU1UcOcXhW3NXtwwcZ.jpg",
-   "arkaplan": "/bJxf4Y8UKOBsWoE3gB6N0hfB04G.jpg",
-   "turler": [
-    "Savaş & Politik",
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 8.227,
-   "oySayisi": 22,
-   "platformlar": {},
-   "wikidata": "Q126476555",
-   "wiki": {
-    "tr": "Mehmed: Fetihler Sultanı",
-    "en": "Mehmed: Fetihler Sultanı"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 3131,
-     "onceki7": 2840,
-     "degisim": 1.102
-    },
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-15"
   },
   {
    "goster": true,
@@ -755,53 +850,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-21",
    "sonBolum": "2026-12-14"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-320759",
-   "tmdbId": 320759,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi",
-    "yabanci-dizi"
-   ],
-   "ad": "Sonra Gözler Görür",
-   "orijinalAd": "Sonra Gözler Görür",
-   "yil": "2026",
-   "ozet": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
-   "poster": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-   "arkaplan": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
-   "turler": [
-    "Dram",
-    "Gizem",
-    "Suç"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 6.0,
-   "oySayisi": 4,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-17"
   },
   {
    "goster": true,
@@ -1037,46 +1085,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
-   "id": "dizi-245841",
-   "tmdbId": 245841,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Gelin",
-   "orijinalAd": "Gelin",
-   "yil": "2024",
-   "ozet": "Zengin ve soylu Develioğlu ailesinin yaşadıkları konakta kara bulutlar dolaşmaktadır. Bu köklü ailenin soyunun devam etmesi, Cihan Develioğlu’nun doğacak olan erkek çocuğuna bağlıdır ancak Cihan, eşinden dolayı çocuk sahibi olamamıştır. Ailesine, geleneklerine özellikle de tüm mal varlığının yegane mirasçısı olarak gördüğü doğacak torunlarına çok önem veren Mukadder Develioğlu, oğlu Cihan Develioğlu’nun erkek çocuk sahibi olabilmesi için acımasız bir oyun oynar. Cihan’ın eşi Beyza’ya tehlikeli bir teklifle giden anne Mukadder Develioğlu, oğlundan boşanmasını ister. Tek amacı erkek torun sahibi olmak olan Mukadder Develioğlu, oğlunun çocuk sahibi olduktan sonra tekrar Beyza ile evleneceğinin sözünü verir.",
-   "poster": "/zXRnWrAooZyGzHQFmelixDTGOet.jpg",
-   "arkaplan": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 7.0,
-   "oySayisi": 3,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-19",
-   "sonBolum": "2026-12-18"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
    "id": "dizi-292710",
    "tmdbId": 292710,
    "tur": "dizi",
@@ -1112,6 +1120,46 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-245841",
+   "tmdbId": 245841,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Gelin",
+   "orijinalAd": "Gelin",
+   "yil": "2024",
+   "ozet": "Zengin ve soylu Develioğlu ailesinin yaşadıkları konakta kara bulutlar dolaşmaktadır. Bu köklü ailenin soyunun devam etmesi, Cihan Develioğlu’nun doğacak olan erkek çocuğuna bağlıdır ancak Cihan, eşinden dolayı çocuk sahibi olamamıştır. Ailesine, geleneklerine özellikle de tüm mal varlığının yegane mirasçısı olarak gördüğü doğacak torunlarına çok önem veren Mukadder Develioğlu, oğlu Cihan Develioğlu’nun erkek çocuk sahibi olabilmesi için acımasız bir oyun oynar. Cihan’ın eşi Beyza’ya tehlikeli bir teklifle giden anne Mukadder Develioğlu, oğlundan boşanmasını ister. Tek amacı erkek torun sahibi olmak olan Mukadder Develioğlu, oğlunun çocuk sahibi olduktan sonra tekrar Beyza ile evleneceğinin sözünü verir.",
+   "poster": "/zXRnWrAooZyGzHQFmelixDTGOet.jpg",
+   "arkaplan": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 7.0,
+   "oySayisi": 3,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-19",
+   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -1232,7 +1280,7 @@ SAHNE_GUN({
    "ulkeler": [
     "TR"
    ],
-   "puan": 6.5,
+   "puan": 7.0,
    "oySayisi": 2,
    "platformlar": {},
    "wikidata": null,
@@ -1970,8 +2018,8 @@ SAHNE_GUN({
     "GB",
     "US"
    ],
-   "puan": 5.5,
-   "oySayisi": 2,
+   "puan": 6.0,
+   "oySayisi": 3,
    "platformlar": {},
    "wikidata": "Q142108450",
    "wiki": {
@@ -2003,9 +2051,10 @@ SAHNE_GUN({
    "yil": "2026",
    "ozet": "Mehdilik iddiasıyla ortaya çıkan bir kişi dünyayı etkisi altına alırken, şüpheci bir istihbarat görevlisi bu hareketin arkasındaki gizli yapılanmanın izini sürer.",
    "poster": "/weXf8WBlKslyZwsl9eKKtljlM6s.jpg",
-   "arkaplan": "/3abegY7wcJhm88AmplIUn6Z9wvi.jpg",
+   "arkaplan": "/qr1xZaI9yMwZSWDAD9ltNxooCBE.jpg",
    "turler": [
-    "Dram"
+    "Gizem",
+    "Aksiyon & Macera"
    ],
    "ulkeler": [
     "TR"
@@ -2355,7 +2404,7 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 8.02,
+   "puan": 8.0,
    "oySayisi": 809,
    "platformlar": {
     "flatrate": [
@@ -2507,8 +2556,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.915,
-   "oySayisi": 985,
+   "puan": 7.917,
+   "oySayisi": 986,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2745,6 +2794,54 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
+   "id": "dizi-256726",
+   "tmdbId": 256726,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Tantara",
+   "orijinalAd": "천천히 강렬하게",
+   "yil": "2026",
+   "ozet": "Mütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
+   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+   "arkaplan": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 7.8,
+   "oySayisi": 15,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q132191008",
+   "wiki": {
+    "tr": null,
+    "en": "Tantara (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 89228,
+     "onceki7": 20998,
+     "degisim": 4.249
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-25",
+   "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
    "id": "dizi-117488",
    "tmdbId": 117488,
    "tur": "dizi",
@@ -2788,54 +2885,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-256726",
-   "tmdbId": 256726,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Tantara",
-   "orijinalAd": "천천히 강렬하게",
-   "yil": "2026",
-   "ozet": "Mütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
-   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-   "arkaplan": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "puan": 7.8,
-   "oySayisi": 15,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q132191008",
-   "wiki": {
-    "tr": null,
-    "en": "Tantara (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 89228,
-     "onceki7": 20998,
-     "degisim": 4.249
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": false,
@@ -2928,54 +2977,54 @@ SAHNE_GUN({
    "sonBolum": "2026-12-14"
   },
   {
-   "goster": false,
-   "kategori": "anime",
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-223911",
-   "tmdbId": 223911,
+   "id": "dizi-292741",
+   "tmdbId": 292741,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "仙逆",
-   "orijinalAd": "仙逆",
-   "yil": "2023",
-   "ozet": null,
-   "poster": "/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
-   "arkaplan": "/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
+   "ad": "Nocturne",
+   "orijinalAd": "Nocturne",
+   "yil": "2026",
+   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
+   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "arkaplan": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
    "turler": [
-    "Animasyon",
+    "Suç",
     "Dram",
-    "Aksiyon & Macera"
+    "Gizem"
    ],
    "ulkeler": [
-    "CN"
+    "US"
    ],
-   "puan": 8.367,
-   "oySayisi": 49,
+   "puan": 7.616,
+   "oySayisi": 95,
    "platformlar": {
     "flatrate": [
-     "Crunchyroll"
+     "TV+"
     ]
    },
-   "wikidata": "Q135639525",
+   "wikidata": "Q140607658",
    "wiki": {
     "tr": null,
-    "en": "Renegade Immortal"
+    "en": "Nocturne (TV series)"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 564,
-     "onceki7": 589,
-     "degisim": 0.958
+     "son7": 138550,
+     "onceki7": 142626,
+     "degisim": 0.971
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
+   "sonrakiBolum": "2026-12-24",
+   "sonBolum": "2026-12-17"
   },
   {
    "goster": true,
@@ -3132,56 +3181,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-22",
    "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-292741",
-   "tmdbId": 292741,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Nocturne",
-   "orijinalAd": "Nocturne",
-   "yil": "2026",
-   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
-   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-   "arkaplan": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-   "turler": [
-    "Suç",
-    "Dram",
-    "Gizem"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.616,
-   "oySayisi": 95,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q140607658",
-   "wiki": {
-    "tr": null,
-    "en": "Nocturne (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 138550,
-     "onceki7": 142626,
-     "degisim": 0.971
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-24",
-   "sonBolum": "2026-12-17"
   },
   {
    "goster": true,
@@ -3805,8 +3804,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 6.0,
-   "oySayisi": 53,
+   "puan": 6.093,
+   "oySayisi": 54,
    "platformlar": {
     "flatrate": [
      "TV+"
