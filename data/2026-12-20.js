@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-12-14",
   "bit": "2026-12-20"
  },
- "uretildi": "2026-12-20T18:38:46+03:00",
+ "uretildi": "2026-12-20T22:51:28+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -17,10 +17,10 @@ SAHNE_GUN({
   }
  ],
  "sayim": {
-  "toplam": 103,
-  "turk": 43,
+  "toplam": 106,
+  "turk": 46,
   "yabanci": 60,
-  "gosterilen": 86,
+  "gosterilen": 89,
   "anime": 16,
   "wikiEslesen": 57,
   "ilgiVerisiOlan": 57,
@@ -45,7 +45,7 @@ SAHNE_GUN({
    "yil": "2026",
    "ozet": "Retro fütüristik şehir Metropia'da özel dedektif Raymond Gunn, kendini uzaylılar, cinayet ve Venus Nova adlı bir multimedya yıldızıyla ilgili bir vakanın içinde bulur.",
    "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-   "arkaplan": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+   "arkaplan": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
    "turler": [
     "Animasyon",
     "Bilim-Kurgu",
@@ -55,8 +55,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.937,
-   "oySayisi": 119,
+   "puan": 7.913,
+   "oySayisi": 132,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -193,8 +193,8 @@ SAHNE_GUN({
    "ulkeler": [
     "IT"
    ],
-   "puan": 7.1,
-   "oySayisi": 19,
+   "puan": 6.9,
+   "oySayisi": 21,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -244,6 +244,48 @@ SAHNE_GUN({
      "Netflix"
     ]
    },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "film-1885922",
+   "tmdbId": 1885922,
+   "tur": "film",
+   "koken": "turk",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "Heracles & 12 Arbitrary Tasks to Stay in School",
+   "orijinalAd": "Heracles & 12 Arbitrary Tasks to Stay in School",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/jeJfj8X145ry6tLlYJ7JZs5Slhv.jpg",
+   "arkaplan": "/d6TqJirYqJgnmEJu18Vwx0l3E69.jpg",
+   "turler": [
+    "Macera",
+    "Komedi",
+    "Fantastik"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
    "wikidata": null,
    "wiki": {
     "tr": null,
@@ -459,8 +501,8 @@ SAHNE_GUN({
    "listeler": [
     "turk-dizi"
    ],
-   "ad": "Arafta season 2",
-   "orijinalAd": "Arafta season 2",
+   "ad": "Arafta",
+   "orijinalAd": "Arafta",
    "yil": "2025",
    "ozet": null,
    "poster": "/2VmcX0Cb4suECDLQG0Xc3fTZIDl.jpg",
@@ -1210,6 +1252,44 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-304596",
+   "tmdbId": 304596,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Melis İşiten ile Zaten Şov",
+   "orijinalAd": "Melis İşiten ile Zaten Şov",
+   "yil": "2023",
+   "ozet": "Yeni sezonun ilk videosunda, yepyeni formatımız Melis İşiten ile Zaten Şov ile tüm sevenlerimize merhaba diyoruz!",
+   "poster": "/k51SwDsQGjcuTJ3U4HGnXSViIQ9.jpg",
+   "arkaplan": "/2shFn45KG9JOGhjegXdefiPMF01.jpg",
+   "turler": [],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-330784",
@@ -1255,44 +1335,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-22",
    "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-304596",
-   "tmdbId": 304596,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Melis İşiten ile Zaten Şov",
-   "orijinalAd": "Melis İşiten ile Zaten Şov",
-   "yil": "2023",
-   "ozet": "Yeni sezonun ilk videosunda, yepyeni formatımız Melis İşiten ile Zaten Şov ile tüm sevenlerimize merhaba diyoruz!",
-   "poster": "/k51SwDsQGjcuTJ3U4HGnXSViIQ9.jpg",
-   "arkaplan": "/2shFn45KG9JOGhjegXdefiPMF01.jpg",
-   "turler": [],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -1374,6 +1416,47 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-24",
+   "sonBolum": "2026-12-17"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-333438",
+   "tmdbId": 333438,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Güneşin Doğduğu Yer",
+   "orijinalAd": "Güneşin Doğduğu Yer",
+   "yil": "2026",
+   "ozet": "Çukurova'nın köklü ailelerinden Kozanlar'ın oğlu Kenan'ın hayatının aşkıyla tanışmasının ardından değişen yaşamı etrafında şekilleniyor. Hikâye Almanya'da başlıyor ve Adana'nın güçlü aile ilişkileriyle örülü dünyasında devam ediyor.",
+   "poster": "/cy8WxfhZc4LUQ0OLq6Juubc5mz4.jpg",
+   "arkaplan": "/vH0UEQ6J5X8wvNqrgNJPOgWneMp.jpg",
+   "turler": [
+    "Aile",
+    "Dram"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 7.0,
+   "oySayisi": 1,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
    "sonBolum": "2026-12-17"
   },
   {
@@ -1463,87 +1546,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
-   "id": "dizi-333438",
-   "tmdbId": 333438,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Güneşin Doğduğu Yer",
-   "orijinalAd": "Güneşin Doğduğu Yer",
-   "yil": "2026",
-   "ozet": "Çukurova'nın köklü ailelerinden Kozanlar'ın oğlu Kenan'ın hayatının aşkıyla tanışmasının ardından değişen yaşamı etrafında şekilleniyor. Hikâye Almanya'da başlıyor ve Adana'nın güçlü aile ilişkileriyle örülü dünyasında devam ediyor.",
-   "poster": "/cy8WxfhZc4LUQ0OLq6Juubc5mz4.jpg",
-   "arkaplan": "/vH0UEQ6J5X8wvNqrgNJPOgWneMp.jpg",
-   "turler": [
-    "Aile",
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 7.0,
-   "oySayisi": 1,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-17"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-331380",
-   "tmdbId": 331380,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Tut Elimi",
-   "orijinalAd": "Tut Elimi",
-   "yil": "2026",
-   "ozet": "Çocukluk yıllarında yolları kesişen Aslan ve Elvan, daha o yaşlarda birbirlerinin kalbine saf bir sevgi bırakır. Yıllar sonra yeniden bir araya geldiklerinde ise kader, yarım kalan aşklarını tamamlamaları için onlardan büyük bedeller ödemelerini isteyecektir. Sevdanın gücü, sosyal farklılıkların ve aile sırlarının gölgesinde sınanacaktır.\n\nBaşrollerde Kayra Zabcı (Elvan Tekin) ve Enes Özdemir’e (Aslan Berksoy)Hasan Ballıktaş (Muzaffer), Nazan Bayazıt (Azime), Başak İlhan (Vildan), Halit Erman Ersoy (Bora), Kerem Tanık (Kadir), Yasemin Nur Öztürk (Gaye), Billur Pınar Yılmaz (Müge), Özdenur Öztekin (Sibel), Ayşegül Aslan (Gülfem) ve Derya Kurtuluş Oktar’dan (Serpil) oluşan ekip eşlik ediyor.",
-   "poster": "/yaeuxgWANvixBW240TsZIQ7CLoo.jpg",
-   "arkaplan": "/kpkhSSGyxV8BfRPP1LOdbHe7FTO.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
    "id": "dizi-238522",
    "tmdbId": 238522,
    "tur": "dizi",
@@ -1584,22 +1586,21 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
-   "id": "dizi-340693",
-   "tmdbId": 340693,
+   "id": "dizi-331380",
+   "tmdbId": 331380,
    "tur": "dizi",
    "koken": "turk",
    "listeler": [
     "turk-dizi"
    ],
-   "ad": "Karakuyu",
-   "orijinalAd": "Karakuyu",
+   "ad": "Tut Elimi",
+   "orijinalAd": "Tut Elimi",
    "yil": "2026",
-   "ozet": "Ferda’nın yıllar sonra aldığı beklenmedik bir mirasla yeniden doğup büyüdüğü topraklara dönmesini konu alıyor. Yıllar önce geride bıraktığı ailesi ve Karakuyu’nun güçlü isimleriyle yeniden karşı karşıya gelen Ferda, kendisine bırakılan toprakların yalnızca bir miras olmadığını fark eder. Geçmişin izleriyle yüzleşirken Karakuyu’da dengelerin de değişmesine neden olan Ferda, bir yandan kardeşlerini korumaya ve kendi hayatının kontrolünü yeniden eline almaya çalışırken, diğer yandan kendisini hiç beklemediği bir mücadelenin içinde bulur. Bu süreçte karşısına çıkan Kahraman ise Ferda’nın hayatında yeni bir kapı aralarken, ikili arasında güçlü bir çekim ve çatışma başlar.",
-   "poster": "/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg",
-   "arkaplan": "/8Zc9A0C7WKb9R7tkxO64PhmY4ob.jpg",
+   "ozet": "Çocukluk yıllarında yolları kesişen Aslan ve Elvan, daha o yaşlarda birbirlerinin kalbine saf bir sevgi bırakır. Yıllar sonra yeniden bir araya geldiklerinde ise kader, yarım kalan aşklarını tamamlamaları için onlardan büyük bedeller ödemelerini isteyecektir. Sevdanın gücü, sosyal farklılıkların ve aile sırlarının gölgesinde sınanacaktır.\n\nBaşrollerde Kayra Zabcı (Elvan Tekin) ve Enes Özdemir’e (Aslan Berksoy)Hasan Ballıktaş (Muzaffer), Nazan Bayazıt (Azime), Başak İlhan (Vildan), Halit Erman Ersoy (Bora), Kerem Tanık (Kadir), Yasemin Nur Öztürk (Gaye), Billur Pınar Yılmaz (Müge), Özdenur Öztekin (Sibel), Ayşegül Aslan (Gülfem) ve Derya Kurtuluş Oktar’dan (Serpil) oluşan ekip eşlik ediyor.",
+   "poster": "/yaeuxgWANvixBW240TsZIQ7CLoo.jpg",
+   "arkaplan": "/kpkhSSGyxV8BfRPP1LOdbHe7FTO.jpg",
    "turler": [
-    "Dram",
-    "Suç"
+    "Dram"
    ],
    "ulkeler": [
     "TR"
@@ -1617,8 +1618,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-24",
-   "sonBolum": "2026-12-17"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-15"
   },
   {
    "goster": true,
@@ -1666,27 +1667,28 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
-   "id": "dizi-301090",
-   "tmdbId": 301090,
+   "id": "dizi-340693",
+   "tmdbId": 340693,
    "tur": "dizi",
    "koken": "turk",
    "listeler": [
     "turk-dizi"
    ],
-   "ad": "Konuşanlar - Disney+",
-   "orijinalAd": "Konuşanlar - Disney+",
-   "yil": "2025",
-   "ozet": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-   "poster": "/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-   "arkaplan": "/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+   "ad": "Karakuyu",
+   "orijinalAd": "Karakuyu",
+   "yil": "2026",
+   "ozet": "Ferda’nın yıllar sonra aldığı beklenmedik bir mirasla yeniden doğup büyüdüğü topraklara dönmesini konu alıyor. Yıllar önce geride bıraktığı ailesi ve Karakuyu’nun güçlü isimleriyle yeniden karşı karşıya gelen Ferda, kendisine bırakılan toprakların yalnızca bir miras olmadığını fark eder. Geçmişin izleriyle yüzleşirken Karakuyu’da dengelerin de değişmesine neden olan Ferda, bir yandan kardeşlerini korumaya ve kendi hayatının kontrolünü yeniden eline almaya çalışırken, diğer yandan kendisini hiç beklemediği bir mücadelenin içinde bulur. Bu süreçte karşısına çıkan Kahraman ise Ferda’nın hayatında yeni bir kapı aralarken, ikili arasında güçlü bir çekim ve çatışma başlar.",
+   "poster": "/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg",
+   "arkaplan": "/8Zc9A0C7WKb9R7tkxO64PhmY4ob.jpg",
    "turler": [
-    "Komedi"
+    "Dram",
+    "Suç"
    ],
    "ulkeler": [
     "TR"
    ],
-   "puan": 5.0,
-   "oySayisi": 4,
+   "puan": 0.0,
+   "oySayisi": 0,
    "platformlar": {},
    "wikidata": null,
    "wiki": {
@@ -1698,8 +1700,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": "2026-12-24",
+   "sonBolum": "2026-12-17"
   },
   {
    "goster": true,
@@ -1780,6 +1782,87 @@ SAHNE_GUN({
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-16"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-301090",
+   "tmdbId": 301090,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Konuşanlar - Disney+",
+   "orijinalAd": "Konuşanlar - Disney+",
+   "yil": "2025",
+   "ozet": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+   "poster": "/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+   "arkaplan": "/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+   "turler": [
+    "Komedi"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 5.0,
+   "oySayisi": 4,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-346219",
+   "tmdbId": 346219,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Beklenen Mehdi",
+   "orijinalAd": "Beklenen Mehdi",
+   "yil": "2026",
+   "ozet": "Mehdilik iddiasıyla ortaya çıkan bir kişi dünyayı etkisi altına alırken, şüpheci bir istihbarat görevlisi bu hareketin arkasındaki gizli yapılanmanın izini sürer.",
+   "poster": "/weXf8WBlKslyZwsl9eKKtljlM6s.jpg",
+   "arkaplan": "/qr1xZaI9yMwZSWDAD9ltNxooCBE.jpg",
+   "turler": [
+    "Gizem",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-19"
   },
   {
    "goster": true,
@@ -1912,6 +1995,57 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": false,
+   "id": "dizi-345698",
+   "tmdbId": 345698,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Nayi Manzil (TV Series)",
+   "orijinalAd": "Nayi Manzil (TV Series)",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+   "arkaplan": "/bB0xCQpxvUyxwCkdtVTrjonmf2x.jpg",
+   "turler": [
+    "Dram",
+    "Aile",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "CN",
+    "DE",
+    "IT",
+    "JP",
+    "NZ",
+    "PK",
+    "KR",
+    "TR",
+    "GB",
+    "US"
+   ],
+   "puan": 6.0,
+   "oySayisi": 3,
+   "platformlar": {},
+   "wikidata": "Q142108450",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2027-01-15",
+   "sonBolum": "2026-12-15"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
    "id": "dizi-320609",
    "tmdbId": 320609,
    "tur": "dizi",
@@ -1944,44 +2078,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-14"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-317839",
-   "tmdbId": 317839,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Yunus'un Odası",
-   "orijinalAd": "Yunus'un Odası",
-   "yil": "2024",
-   "ozet": null,
-   "poster": "/AoOAhH4waFmJ1bm4AKLi7WxPc46.jpg",
-   "arkaplan": "/6ELw6nc0auMlf8j3d5tgSkn6yuM.jpg",
-   "turler": [],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -2022,6 +2118,44 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-06"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-317839",
+   "tmdbId": 317839,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Yunus'un Odası",
+   "orijinalAd": "Yunus'un Odası",
+   "yil": "2024",
+   "ozet": null,
+   "poster": "/AoOAhH4waFmJ1bm4AKLi7WxPc46.jpg",
+   "arkaplan": "/6ELw6nc0auMlf8j3d5tgSkn6yuM.jpg",
+   "turler": [],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -2130,7 +2264,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.03,
-   "oySayisi": 11262,
+   "oySayisi": 11263,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -2181,8 +2315,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 6.7,
-   "oySayisi": 394,
+   "puan": 6.675,
+   "oySayisi": 395,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -2289,8 +2423,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.3,
-   "oySayisi": 3026,
+   "puan": 8.316,
+   "oySayisi": 3027,
    "platformlar": {
     "buy": [
      "Amazon Video"
@@ -2421,99 +2555,54 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-130853",
-   "tmdbId": 130853,
+   "id": "dizi-259909",
+   "tmdbId": 259909,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "Pis Maymun",
-   "orijinalAd": "Bad Monkey",
-   "yil": "2024",
-   "ozet": "Güney Florida'da eskiden dedektif olan bir restoran denetmeni, bir turistin balığa çıkıp kopmuş bir kol bulmasından sonra açgözlülük ve yolsuzluk dolu bir dünyaya çekilir. Ve evet, olayın içinde bir maymun da var.",
-   "poster": "/AbW1OTlKYD2Mlzxt0YlY0eGrdfp.jpg",
-   "arkaplan": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-   "turler": [
-    "Komedi",
-    "Suç"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.18,
-   "oySayisi": 255,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q110864087",
-   "wiki": {
-    "tr": null,
-    "en": "Bad Monkey (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 54888,
-     "onceki7": 66319,
-     "degisim": 0.828
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-22",
-   "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-80748",
-   "tmdbId": 80748,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "FBI",
-   "orijinalAd": "FBI",
-   "yil": "2018",
-   "ozet": "Teröre ve organize suçlara karşı ülke güvenliğini sağlamak için kendi hayatlarını hiçe sayan, birbirinden yetenekli FBI ajanları nefes kesen maceralarıyla karşınızda...",
-   "poster": "/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "arkaplan": "/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+   "ad": "Dexter: Resurrection",
+   "orijinalAd": "Dexter: Resurrection",
+   "yil": "2025",
+   "ozet": "Dexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
+   "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "arkaplan": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
    "turler": [
     "Suç",
-    "Aksiyon & Macera",
-    "Dram"
+    "Dram",
+    "Gizem"
    ],
    "ulkeler": [
     "US"
    ],
-   "puan": 7.9,
-   "oySayisi": 986,
+   "puan": 8.549,
+   "oySayisi": 832,
    "platformlar": {
     "flatrate": [
      "TOD TV"
     ]
    },
-   "wikidata": "Q42301907",
+   "wikidata": "Q127919404",
    "wiki": {
-    "tr": null,
-    "en": "FBI (TV series)"
+    "tr": "Dexter: Resurrection",
+    "en": "Dexter: Resurrection"
    },
    "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 13622,
-     "onceki7": 13865,
-     "degisim": 0.982
+    "tr": {
+     "son7": 257,
+     "onceki7": 299,
+     "degisim": 0.86
     },
-    "trEnOran": null
+    "en": {
+     "son7": 92409,
+     "onceki7": 93336,
+     "degisim": 0.99
+    },
+    "trEnOran": 0.0028
    },
-   "sonrakiBolum": "2027-01-25",
-   "sonBolum": "2026-12-14"
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
   },
   {
    "goster": false,
@@ -2573,60 +2662,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-259909",
-   "tmdbId": 259909,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Dexter: Resurrection",
-   "orijinalAd": "Dexter: Resurrection",
-   "yil": "2025",
-   "ozet": "Dexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
-   "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-   "arkaplan": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "turler": [
-    "Suç",
-    "Dram",
-    "Gizem"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 8.545,
-   "oySayisi": 829,
-   "platformlar": {
-    "flatrate": [
-     "TOD TV"
-    ]
-   },
-   "wikidata": "Q127919404",
-   "wiki": {
-    "tr": "Dexter: Resurrection",
-    "en": "Dexter: Resurrection"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 257,
-     "onceki7": 299,
-     "degisim": 0.86
-    },
-    "en": {
-     "son7": 92409,
-     "onceki7": 93336,
-     "degisim": 0.99
-    },
-    "trEnOran": 0.0028
-   },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
    "id": "dizi-1549",
    "tmdbId": 1549,
    "tur": "dizi",
@@ -2673,6 +2708,105 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-25",
    "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-80748",
+   "tmdbId": 80748,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "FBI",
+   "orijinalAd": "FBI",
+   "yil": "2018",
+   "ozet": "Teröre ve organize suçlara karşı ülke güvenliğini sağlamak için kendi hayatlarını hiçe sayan, birbirinden yetenekli FBI ajanları nefes kesen maceralarıyla karşınızda...",
+   "poster": "/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "arkaplan": "/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+   "turler": [
+    "Suç",
+    "Aksiyon & Macera",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.9,
+   "oySayisi": 986,
+   "platformlar": {
+    "flatrate": [
+     "TOD TV"
+    ]
+   },
+   "wikidata": "Q42301907",
+   "wiki": {
+    "tr": null,
+    "en": "FBI (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 13622,
+     "onceki7": 13865,
+     "degisim": 0.982
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2027-01-25",
+   "sonBolum": "2026-12-14"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-130853",
+   "tmdbId": 130853,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Pis Maymun",
+   "orijinalAd": "Bad Monkey",
+   "yil": "2024",
+   "ozet": "Güney Florida'da eskiden dedektif olan bir restoran denetmeni, bir turistin balığa çıkıp kopmuş bir kol bulmasından sonra açgözlülük ve yolsuzluk dolu bir dünyaya çekilir. Ve evet, olayın içinde bir maymun da var.",
+   "poster": "/AbW1OTlKYD2Mlzxt0YlY0eGrdfp.jpg",
+   "arkaplan": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+   "turler": [
+    "Komedi",
+    "Suç"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.18,
+   "oySayisi": 255,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q110864087",
+   "wiki": {
+    "tr": null,
+    "en": "Bad Monkey (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 54888,
+     "onceki7": 66319,
+     "degisim": 0.828
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-22",
+   "sonBolum": "2026-12-15"
   },
   {
    "goster": true,
@@ -2785,6 +2919,56 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
+   "id": "dizi-296244",
+   "tmdbId": 296244,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Frisco King",
+   "orijinalAd": "Frisco King",
+   "yil": "2026",
+   "ozet": "Eski mahkum Russell Lee Washington Jr., hapishanede Dwight ile arkadaş olur. Mafya tarafından Tulsa'da onu öldürmek için gönderilen Washington, bunun yerine Teksas'ın Frisco şehrinde kendi suç imparatorluğunu kurmaya karar verir.",
+   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "arkaplan": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+   "turler": [
+    "Suç",
+    "Dram",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 8.6,
+   "oySayisi": 9,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q139592499",
+   "wiki": {
+    "tr": null,
+    "en": "Frisco King"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 74350,
+     "onceki7": 26514,
+     "degisim": 2.804
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-25",
+   "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
    "id": "dizi-256726",
    "tmdbId": 256726,
    "tur": "dizi",
@@ -2829,55 +3013,6 @@ SAHNE_GUN({
    "sonBolum": "2026-12-18"
   },
   {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-117488",
-   "tmdbId": 117488,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Yellowjackets",
-   "orijinalAd": "Yellowjackets",
-   "yil": "2021",
-   "ozet": "Dizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
-   "poster": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-   "arkaplan": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-   "turler": [
-    "Dram",
-    "Gizem"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.428,
-   "oySayisi": 1104,
-   "platformlar": {
-    "flatrate": [
-     "TOD TV"
-    ]
-   },
-   "wikidata": "Q106830311",
-   "wiki": {
-    "tr": null,
-    "en": "Yellowjackets (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 81626,
-     "onceki7": 96375,
-     "degisim": 0.847
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
-  },
-  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": false,
@@ -2916,6 +3051,155 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-117488",
+   "tmdbId": 117488,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Yellowjackets",
+   "orijinalAd": "Yellowjackets",
+   "yil": "2021",
+   "ozet": "Dizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
+   "poster": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+   "arkaplan": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+   "turler": [
+    "Dram",
+    "Gizem"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.4,
+   "oySayisi": 1105,
+   "platformlar": {
+    "flatrate": [
+     "TOD TV"
+    ]
+   },
+   "wikidata": "Q106830311",
+   "wiki": {
+    "tr": null,
+    "en": "Yellowjackets (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 81626,
+     "onceki7": 96375,
+     "degisim": 0.847
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-292741",
+   "tmdbId": 292741,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Nocturne",
+   "orijinalAd": "Nocturne",
+   "yil": "2026",
+   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
+   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "arkaplan": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+   "turler": [
+    "Suç",
+    "Dram",
+    "Gizem"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.609,
+   "oySayisi": 96,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q140607658",
+   "wiki": {
+    "tr": null,
+    "en": "Nocturne (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 135701,
+     "onceki7": 143032,
+     "degisim": 0.949
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-24",
+   "sonBolum": "2026-12-17"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-223911",
+   "tmdbId": 223911,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "仙逆",
+   "orijinalAd": "仙逆",
+   "yil": "2023",
+   "ozet": null,
+   "poster": "/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
+   "arkaplan": "/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
+   "turler": [
+    "Animasyon",
+    "Dram",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "CN"
+   ],
+   "puan": 8.4,
+   "oySayisi": 49,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q135639525",
+   "wiki": {
+    "tr": null,
+    "en": "Renegade Immortal"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 598,
+     "onceki7": 578,
+     "degisim": 1.035
+    },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-20",
@@ -2972,149 +3256,96 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-292741",
-   "tmdbId": 292741,
+   "id": "dizi-34634",
+   "tmdbId": 34634,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "Nocturne",
-   "orijinalAd": "Nocturne",
-   "yil": "2026",
-   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
-   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-   "arkaplan": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+   "ad": "Altın Peşinde",
+   "orijinalAd": "Gold Rush",
+   "yil": "2010",
+   "ozet": "Altın peşindeki hırslı madencilerin hayatlarını takip edin, kuzeye doğru yola çıkarken. Yeni madenciler, yeni hak iddiaları, yeni makineler ve yer altından altın çıkarma konusunda yeni yollarla, riskler her zamankinden daha yüksek. Ama büyük riskler, daha büyük kazançlar getirecek mi?",
+   "poster": "/g7bGSjPhGA7QfHYuo5VlvnvS0vH.jpg",
+   "arkaplan": "/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
    "turler": [
-    "Suç",
-    "Dram",
-    "Gizem"
+    "Gerçeklik"
    ],
    "ulkeler": [
     "US"
    ],
-   "puan": 7.616,
-   "oySayisi": 95,
+   "puan": 7.2,
+   "oySayisi": 199,
    "platformlar": {
     "flatrate": [
-     "TV+"
+     "HBO Max"
     ]
    },
-   "wikidata": "Q140607658",
+   "wikidata": "Q1535987",
    "wiki": {
     "tr": null,
-    "en": "Nocturne (TV series)"
+    "en": "Gold Rush (TV series)"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 135701,
-     "onceki7": 143032,
-     "degisim": 0.949
+     "son7": 3202,
+     "onceki7": 3143,
+     "degisim": 1.019
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-24",
-   "sonBolum": "2026-12-17"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-223911",
-   "tmdbId": 223911,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "仙逆",
-   "orijinalAd": "仙逆",
-   "yil": "2023",
-   "ozet": null,
-   "poster": "/zlJ4dqSnoraUSB821BZEGUcveP9.jpg",
-   "arkaplan": "/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
-   "turler": [
-    "Animasyon",
-    "Dram",
-    "Aksiyon & Macera"
-   ],
-   "ulkeler": [
-    "CN"
-   ],
-   "puan": 8.367,
-   "oySayisi": 49,
-   "platformlar": {
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q135639525",
-   "wiki": {
-    "tr": null,
-    "en": "Renegade Immortal"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 598,
-     "onceki7": 578,
-     "degisim": 1.035
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-296244",
-   "tmdbId": 296244,
+   "id": "dizi-202297",
+   "tmdbId": 202297,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "Frisco King",
-   "orijinalAd": "Frisco King",
-   "yil": "2026",
-   "ozet": "Eski mahkum Russell Lee Washington Jr., hapishanede Dwight ile arkadaş olur. Mafya tarafından Tulsa'da onu öldürmek için gönderilen Washington, bunun yerine Teksas'ın Frisco şehrinde kendi suç imparatorluğunu kurmaya karar verir.",
-   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "arkaplan": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+   "ad": "Fire Country",
+   "orijinalAd": "Fire Country",
+   "yil": "2022",
+   "ozet": "Hapis süresini kısaltmak isteyen genç mahkum Bode, yetenekli itfaiyecilerle çalışacağı bir programa katılır ancak kendi kasabasına atanması işleri zorlaştıracaktır.",
+   "poster": "/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+   "arkaplan": "/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
    "turler": [
-    "Suç",
     "Dram",
-    "Komedi"
+    "Suç"
    ],
    "ulkeler": [
     "US"
    ],
-   "puan": 8.556,
-   "oySayisi": 9,
+   "puan": 7.997,
+   "oySayisi": 193,
    "platformlar": {
     "flatrate": [
-     "TV+"
+     "TOD TV"
     ]
    },
-   "wikidata": "Q139592499",
+   "wikidata": "Q114434662",
    "wiki": {
     "tr": null,
-    "en": "Frisco King"
+    "en": "Fire Country"
    },
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 74350,
-     "onceki7": 26514,
-     "degisim": 2.804
+     "son7": 11880,
+     "onceki7": 12172,
+     "degisim": 0.976
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
+   "sonrakiBolum": "2027-01-08",
    "sonBolum": "2026-12-18"
   },
   {
@@ -3229,152 +3460,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
-   "id": "dizi-248830",
-   "tmdbId": 248830,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Oyuna Devam",
-   "orijinalAd": "Stick",
-   "yil": "2025",
-   "ozet": "Pryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
-   "poster": "/zxNo7GKGz3ejzIAQMvFUsckyvec.jpg",
-   "arkaplan": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-   "turler": [
-    "Komedi",
-    "Dram"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.336,
-   "oySayisi": 162,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q130342169",
-   "wiki": {
-    "tr": null,
-    "en": "Stick (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 41760,
-     "onceki7": 36559,
-     "degisim": 1.142
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-22",
-   "sonBolum": "2026-12-15"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-202297",
-   "tmdbId": 202297,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Fire Country",
-   "orijinalAd": "Fire Country",
-   "yil": "2022",
-   "ozet": "Hapis süresini kısaltmak isteyen genç mahkum Bode, yetenekli itfaiyecilerle çalışacağı bir programa katılır ancak kendi kasabasına atanması işleri zorlaştıracaktır.",
-   "poster": "/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-   "arkaplan": "/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-   "turler": [
-    "Dram",
-    "Suç"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.997,
-   "oySayisi": 193,
-   "platformlar": {
-    "flatrate": [
-     "TOD TV"
-    ]
-   },
-   "wikidata": "Q114434662",
-   "wiki": {
-    "tr": null,
-    "en": "Fire Country"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 11880,
-     "onceki7": 12172,
-     "degisim": 0.976
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2027-01-08",
-   "sonBolum": "2026-12-18"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-34634",
-   "tmdbId": 34634,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Altın Peşinde",
-   "orijinalAd": "Gold Rush",
-   "yil": "2010",
-   "ozet": "Altın peşindeki hırslı madencilerin hayatlarını takip edin, kuzeye doğru yola çıkarken. Yeni madenciler, yeni hak iddiaları, yeni makineler ve yer altından altın çıkarma konusunda yeni yollarla, riskler her zamankinden daha yüksek. Ama büyük riskler, daha büyük kazançlar getirecek mi?",
-   "poster": "/g7bGSjPhGA7QfHYuo5VlvnvS0vH.jpg",
-   "arkaplan": "/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.2,
-   "oySayisi": 199,
-   "platformlar": {
-    "flatrate": [
-     "HBO Max"
-    ]
-   },
-   "wikidata": "Q1535987",
-   "wiki": {
-    "tr": null,
-    "en": "Gold Rush (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 3202,
-     "onceki7": 3143,
-     "degisim": 1.019
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-18"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
    "id": "dizi-256711",
    "tmdbId": 256711,
    "tur": "dizi",
@@ -3420,50 +3505,102 @@ SAHNE_GUN({
    "sonBolum": "2026-12-18"
   },
   {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-216467",
-   "tmdbId": 216467,
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-248830",
+   "tmdbId": 248830,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "夜桜さんちの大作戦",
-   "orijinalAd": "夜桜さんちの大作戦",
-   "yil": "2024",
-   "ozet": null,
-   "poster": "/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
-   "arkaplan": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+   "ad": "Oyuna Devam",
+   "orijinalAd": "Stick",
+   "yil": "2025",
+   "ozet": "Pryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
+   "poster": "/zxNo7GKGz3ejzIAQMvFUsckyvec.jpg",
+   "arkaplan": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
    "turler": [
-    "Animasyon",
     "Komedi",
-    "Aksiyon & Macera"
+    "Dram"
    ],
    "ulkeler": [
-    "JP"
+    "US"
    ],
-   "puan": 7.5,
-   "oySayisi": 77,
+   "puan": 7.34,
+   "oySayisi": 163,
    "platformlar": {
     "flatrate": [
-     "Disney Plus"
+     "TV+"
     ]
    },
-   "wikidata": "Q115734787",
+   "wikidata": "Q130342169",
    "wiki": {
     "tr": null,
-    "en": null
+    "en": "Stick (TV series)"
    },
    "ilgi": {
     "tr": null,
-    "en": null,
+    "en": {
+     "son7": 41760,
+     "onceki7": 36559,
+     "degisim": 1.142
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-22",
+   "sonBolum": "2026-12-15"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-258862",
+   "tmdbId": 258862,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Kutsal Mücevher",
+   "orijinalAd": "신의 구슬",
+   "yil": "2026",
+   "ozet": "1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
+   "poster": "/39R1XzpNJNWNqyMQ5c1N4TfHgKG.jpg",
+   "arkaplan": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+   "turler": [
+    "Dram",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 6.5,
+   "oySayisi": 8,
+   "platformlar": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ]
+   },
+   "wikidata": "Q131443249",
+   "wiki": {
+    "tr": null,
+    "en": "Sacred Jewel"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 2480,
+     "onceki7": 3807,
+     "degisim": 0.651
+    },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
+   "sonBolum": "2026-12-19"
   },
   {
    "goster": true,
@@ -3521,55 +3658,6 @@ SAHNE_GUN({
    "sonBolum": "2026-12-16"
   },
   {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-258862",
-   "tmdbId": 258862,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Kutsal Mücevher",
-   "orijinalAd": "신의 구슬",
-   "yil": "2026",
-   "ozet": "1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
-   "poster": "/39R1XzpNJNWNqyMQ5c1N4TfHgKG.jpg",
-   "arkaplan": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-   "turler": [
-    "Dram",
-    "Aksiyon & Macera"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "puan": 6.5,
-   "oySayisi": 8,
-   "platformlar": {
-    "flatrate": [
-     "Amazon Prime Video"
-    ]
-   },
-   "wikidata": "Q131443249",
-   "wiki": {
-    "tr": null,
-    "en": "Sacred Jewel"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 2480,
-     "onceki7": 3807,
-     "degisim": 0.651
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-19"
-  },
-  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": true,
@@ -3619,6 +3707,198 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-216467",
+   "tmdbId": 216467,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "夜桜さんちの大作戦",
+   "orijinalAd": "夜桜さんちの大作戦",
+   "yil": "2024",
+   "ozet": null,
+   "poster": "/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
+   "arkaplan": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+   "turler": [
+    "Animasyon",
+    "Komedi",
+    "Aksiyon & Macera"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.5,
+   "oySayisi": 77,
+   "platformlar": {
+    "flatrate": [
+     "Disney Plus"
+    ]
+   },
+   "wikidata": "Q115734787",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-249522",
+   "tmdbId": 249522,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Beast Games",
+   "orijinalAd": "Beast Games",
+   "yil": "2024",
+   "ozet": "1.000 yarışmacı, 5 milyon dolarlık nakit ödülü kazanma şansı için tırnak yediren fiziksel ve zihinsel mücadelelerde paylaşıyor. Her hafta yarışmacılar milyon dolarları kazanan kişi olma umuduyla yarışta kalmak için güçlerini ve zekâlarını ortaya koyacaklar.",
+   "poster": "/gNvRMbgKEkjrmISmTOmAW71d3Ql.jpg",
+   "arkaplan": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.307,
+   "oySayisi": 269,
+   "platformlar": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ]
+   },
+   "wikidata": "Q129171166",
+   "wiki": {
+    "tr": "Beast Games",
+    "en": "Beast Games"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 286,
+     "onceki7": 48,
+     "degisim": 5.958
+    },
+    "en": {
+     "son7": 22500,
+     "onceki7": 6832,
+     "degisim": 3.293
+    },
+    "trEnOran": 0.0127
+   },
+   "sonrakiBolum": "2026-12-23",
+   "sonBolum": "2026-12-16"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-126437",
+   "tmdbId": 126437,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Ao Ashi",
+   "orijinalAd": "アオアシ",
+   "yil": "2022",
+   "ozet": "Manga, Ehime bölgesinde yaşayan üçüncü sınıf ortaokul öğrencisi Ashito Aoi’yi konu alıyor. Ashito’nun güçlü bir futbol yeteneği vardır ama, onu gizlemeye çalışır. Çok dürüst kişiliği olmasından dolayı, onun için büyük bir aksilik yaratan felakete sebep olur. Daha sonra, güçlü J-Club takımı Tokyo City Esperion’un emektar futbolcusu ve kulübün genç takımının koçu Tatsuya Fukuya, Ashito’nun karşısına çıkar. Tatsuya, Ashito’yla karşılaşıp ondaki yeteneğini görür ve onu Tokyo’daki genç takımda denemek için davet eder.",
+   "poster": "/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
+   "arkaplan": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+   "turler": [
+    "Animasyon"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.9,
+   "oySayisi": 80,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q112299509",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-20",
+   "sonBolum": "2026-12-13"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-254630",
+   "tmdbId": 254630,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "12 12 12",
+   "orijinalAd": "12 12 12",
+   "yil": "2026",
+   "ozet": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
+   "poster": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "arkaplan": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "turler": [
+    "Aksiyon & Macera",
+    "Suç",
+    "Dram"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 6.1,
+   "oySayisi": 54,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q134719215",
+   "wiki": {
+    "tr": null,
+    "en": "12 12 12"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 47115,
+     "onceki7": 45564,
+     "degisim": 1.034
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-24",
+   "sonBolum": "2026-12-17"
   },
   {
    "goster": true,
@@ -3731,85 +4011,36 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-254630",
-   "tmdbId": 254630,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-230003",
+   "tmdbId": 230003,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "12 12 12",
-   "orijinalAd": "12 12 12",
-   "yil": "2026",
-   "ozet": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-   "poster": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-   "arkaplan": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "ad": "Kafes",
+   "orijinalAd": "La Cage",
+   "yil": "2024",
+   "ozet": "Profesyonellik hayalleri kuran genç bir dövüşçü, kendini göstermekte zorlanmaktadır. Ama kaderin bir cilvesiyle büyük bir fırsat ve acımasız bir rekabetle karşı karşıya kalır.",
+   "poster": "/71T2gSrWDgvxSRN7jMOzeLfG9LX.jpg",
+   "arkaplan": "/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
    "turler": [
     "Aksiyon & Macera",
-    "Suç",
     "Dram"
    ],
    "ulkeler": [
-    "US"
+    "FR"
    ],
-   "puan": 6.093,
-   "oySayisi": 54,
+   "puan": 6.574,
+   "oySayisi": 115,
    "platformlar": {
     "flatrate": [
-     "TV+"
+     "Netflix"
     ]
    },
-   "wikidata": "Q134719215",
-   "wiki": {
-    "tr": null,
-    "en": "12 12 12"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 47115,
-     "onceki7": 45564,
-     "degisim": 1.034
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-24",
-   "sonBolum": "2026-12-17"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-126437",
-   "tmdbId": 126437,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Ao Ashi",
-   "orijinalAd": "アオアシ",
-   "yil": "2022",
-   "ozet": "Manga, Ehime bölgesinde yaşayan üçüncü sınıf ortaokul öğrencisi Ashito Aoi’yi konu alıyor. Ashito’nun güçlü bir futbol yeteneği vardır ama, onu gizlemeye çalışır. Çok dürüst kişiliği olmasından dolayı, onun için büyük bir aksilik yaratan felakete sebep olur. Daha sonra, güçlü J-Club takımı Tokyo City Esperion’un emektar futbolcusu ve kulübün genç takımının koçu Tatsuya Fukuya, Ashito’nun karşısına çıkar. Tatsuya, Ashito’yla karşılaşıp ondaki yeteneğini görür ve onu Tokyo’daki genç takımda denemek için davet eder.",
-   "poster": "/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
-   "arkaplan": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-   "turler": [
-    "Animasyon"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.9,
-   "oySayisi": 80,
-   "platformlar": {
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q112299509",
+   "wikidata": "Q125636937",
    "wiki": {
     "tr": null,
     "en": null
@@ -3819,59 +4050,7 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-20",
-   "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-249522",
-   "tmdbId": 249522,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Beast Games",
-   "orijinalAd": "Beast Games",
-   "yil": "2024",
-   "ozet": "1.000 yarışmacı, 5 milyon dolarlık nakit ödülü kazanma şansı için tırnak yediren fiziksel ve zihinsel mücadelelerde paylaşıyor. Her hafta yarışmacılar milyon dolarları kazanan kişi olma umuduyla yarışta kalmak için güçlerini ve zekâlarını ortaya koyacaklar.",
-   "poster": "/gNvRMbgKEkjrmISmTOmAW71d3Ql.jpg",
-   "arkaplan": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.308,
-   "oySayisi": 268,
-   "platformlar": {
-    "flatrate": [
-     "Amazon Prime Video"
-    ]
-   },
-   "wikidata": "Q129171166",
-   "wiki": {
-    "tr": "Beast Games",
-    "en": "Beast Games"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 286,
-     "onceki7": 48,
-     "degisim": 5.958
-    },
-    "en": {
-     "son7": 22500,
-     "onceki7": 6832,
-     "degisim": 3.293
-    },
-    "trEnOran": 0.0127
-   },
-   "sonrakiBolum": "2026-12-23",
+   "sonrakiBolum": null,
    "sonBolum": "2026-12-16"
   },
   {
@@ -3918,51 +4097,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": "2026-12-20",
    "sonBolum": "2026-12-13"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-230003",
-   "tmdbId": 230003,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Kafes",
-   "orijinalAd": "La Cage",
-   "yil": "2024",
-   "ozet": "Profesyonellik hayalleri kuran genç bir dövüşçü, kendini göstermekte zorlanmaktadır. Ama kaderin bir cilvesiyle büyük bir fırsat ve acımasız bir rekabetle karşı karşıya kalır.",
-   "poster": "/71T2gSrWDgvxSRN7jMOzeLfG9LX.jpg",
-   "arkaplan": "/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-   "turler": [
-    "Aksiyon & Macera",
-    "Dram"
-   ],
-   "ulkeler": [
-    "FR"
-   ],
-   "puan": 6.574,
-   "oySayisi": 115,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q125636937",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-16"
   },
   {
    "goster": true,
@@ -4318,8 +4452,8 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 5.6,
-   "oySayisi": 8,
+   "puan": 5.7,
+   "oySayisi": 9,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -4563,8 +4697,8 @@ SAHNE_GUN({
    "ulkeler": [
     "GB"
    ],
-   "puan": 7.476,
-   "oySayisi": 333,
+   "puan": 7.475,
+   "oySayisi": 334,
    "platformlar": {
     "flatrate": [
      "TOD TV"
