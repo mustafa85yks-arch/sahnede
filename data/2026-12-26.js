@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-12-20",
   "bit": "2026-12-26"
  },
- "uretildi": "2026-12-26T00:10:38+03:00",
+ "uretildi": "2026-12-26T13:52:05+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -17,14 +17,14 @@ SAHNE_GUN({
   }
  ],
  "sayim": {
-  "toplam": 95,
-  "turk": 40,
+  "toplam": 96,
+  "turk": 41,
   "yabanci": 55,
-  "gosterilen": 70,
+  "gosterilen": 71,
   "anime": 24,
   "wikiEslesen": 46,
   "ilgiVerisiOlan": 46,
-  "platformBilinen": 64
+  "platformBilinen": 65
  },
  "hatalar": [],
  "yapimlar": [
@@ -44,7 +44,7 @@ SAHNE_GUN({
    "orijinalAd": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "yil": "2026",
    "ozet": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
-   "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+   "poster": "/xzQazwQ0tc0CutG25pN5rVsQDBW.jpg",
    "arkaplan": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
    "turler": [
     "Komedi",
@@ -54,8 +54,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.388,
-   "oySayisi": 206,
+   "puan": 7.423,
+   "oySayisi": 260,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -68,16 +68,61 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 374,
-     "onceki7": 46,
-     "degisim": 8.13
+     "son7": 501,
+     "onceki7": 45,
+     "degisim": 11.133
     },
     "en": {
-     "son7": 389138,
-     "onceki7": 88162,
-     "degisim": 4.414
+     "son7": 555411,
+     "onceki7": 86102,
+     "degisim": 6.451
     },
-    "trEnOran": 0.001
+    "trEnOran": 0.0009
+   },
+   "sonrakiBolum": null,
+   "sonBolum": null
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "film-1579433",
+   "tmdbId": 1579433,
+   "tur": "film",
+   "koken": "yabanci",
+   "listeler": [
+    "dijital-cikis"
+   ],
+   "ad": "Ev Ajanı 2",
+   "orijinalAd": "크로스 2",
+   "yil": "2026",
+   "ozet": "Hayat tam normale dönmüşken, ev erkeğine dönüşen eski bir ajan ile dedektif eşine gizli bir görev verilir: Joseon hanedanına ait kayıp kraliyet hazinesini bulmak.",
+   "poster": "/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+   "arkaplan": "/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+   "turler": [
+    "Aksiyon",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 7.5,
+   "oySayisi": 6,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q137843078",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
    },
    "sonrakiBolum": null,
    "sonBolum": null
@@ -107,7 +152,7 @@ SAHNE_GUN({
    "ulkeler": [
     "PL"
    ],
-   "puan": 7.041,
+   "puan": 7.0,
    "oySayisi": 133,
    "platformlar": {
     "buy": [
@@ -124,16 +169,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 31,
-     "onceki7": 26,
-     "degisim": 1.192
+     "son7": 52,
+     "onceki7": 25,
+     "degisim": 2.08
     },
     "en": {
-     "son7": 19549,
-     "onceki7": 21412,
-     "degisim": 0.913
+     "son7": 21218,
+     "onceki7": 21406,
+     "degisim": 0.991
     },
-    "trEnOran": 0.0016
+    "trEnOran": 0.0025
    },
    "sonrakiBolum": null,
    "sonBolum": null
@@ -244,8 +289,8 @@ SAHNE_GUN({
    "ulkeler": [
     "TR"
    ],
-   "puan": 8.8,
-   "oySayisi": 51,
+   "puan": 8.846,
+   "oySayisi": 52,
    "platformlar": {
     "flatrate": [
      "Amazon Prime Video"
@@ -355,9 +400,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3602,
-     "onceki7": 3796,
-     "degisim": 0.949
+     "son7": 3735,
+     "onceki7": 3763,
+     "degisim": 0.993
     },
     "en": null,
     "trEnOran": null
@@ -404,56 +449,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3580,
-     "onceki7": 5885,
-     "degisim": 0.608
+     "son7": 3161,
+     "onceki7": 5919,
+     "degisim": 0.534
     },
     "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-27",
    "sonBolum": "2026-12-20"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-306118",
-   "tmdbId": 306118,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Arafta",
-   "orijinalAd": "Arafta",
-   "yil": "2025",
-   "ozet": null,
-   "poster": "/2VmcX0Cb4suECDLQG0Xc3fTZIDl.jpg",
-   "arkaplan": "/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
-   "turler": [
-    "Dram",
-    "Aile"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 9.1,
-   "oySayisi": 27,
-   "platformlar": {},
-   "wikidata": "Q138012917",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-21"
   },
   {
    "goster": true,
@@ -491,9 +495,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2981,
-     "onceki7": 2987,
-     "degisim": 0.998
+     "son7": 3026,
+     "onceki7": 2975,
+     "degisim": 1.017
     },
     "en": null,
     "trEnOran": null
@@ -535,15 +539,56 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3961,
-     "onceki7": 3256,
-     "degisim": 1.217
+     "son7": 4043,
+     "onceki7": 3207,
+     "degisim": 1.261
     },
     "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-26",
    "sonBolum": "2026-12-19"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-306118",
+   "tmdbId": 306118,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Arafta",
+   "orijinalAd": "Arafta",
+   "yil": "2025",
+   "ozet": null,
+   "poster": "/2VmcX0Cb4suECDLQG0Xc3fTZIDl.jpg",
+   "arkaplan": "/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
+   "turler": [
+    "Dram",
+    "Aile"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 9.1,
+   "oySayisi": 27,
+   "platformlar": {},
+   "wikidata": "Q138012917",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -585,9 +630,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 7533,
-     "onceki7": 8455,
-     "degisim": 0.891
+     "son7": 7402,
+     "onceki7": 8266,
+     "degisim": 0.895
     },
     "en": null,
     "trEnOran": null
@@ -630,15 +675,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3577,
-     "onceki7": 3578,
-     "degisim": 1.0
+     "son7": 3647,
+     "onceki7": 3435,
+     "degisim": 1.062
     },
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": "2027-01-01",
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -716,9 +761,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3640,
-     "onceki7": 3076,
-     "degisim": 1.183
+     "son7": 3697,
+     "onceki7": 3131,
+     "degisim": 1.181
     },
     "en": null,
     "trEnOran": null
@@ -803,15 +848,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 4596,
-     "onceki7": 4944,
-     "degisim": 0.93
+     "son7": 4823,
+     "onceki7": 4752,
+     "degisim": 1.015
     },
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -852,9 +897,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5965,
-     "onceki7": 3002,
-     "degisim": 1.987
+     "son7": 6046,
+     "onceki7": 3637,
+     "degisim": 1.662
     },
     "en": null,
     "trEnOran": null
@@ -943,9 +988,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 1890,
-     "onceki7": 1519,
-     "degisim": 1.244
+     "son7": 1920,
+     "onceki7": 1521,
+     "degisim": 1.262
     },
     "en": null,
     "trEnOran": null
@@ -989,15 +1034,60 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 954,
-     "onceki7": 1028,
-     "degisim": 0.928
+     "son7": 951,
+     "onceki7": 982,
+     "degisim": 0.968
     },
     "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-31",
    "sonBolum": "2026-12-24"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-230723",
+   "tmdbId": 230723,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi",
+    "yabanci-dizi"
+   ],
+   "ad": "Nemlizade",
+   "orijinalAd": "Nemlizade",
+   "yil": "2023",
+   "ozet": "Mahalleye gelen kamera sahibi Kamil'in mahallede Onur'la karşılaşması ile Onur'un hayatında olanları çekmeye başlar ve olaylar birbirini izler",
+   "poster": "/jBYvly9QlXQvwtTAGG18a5jh7Dc.jpg",
+   "arkaplan": "/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
+   "turler": [
+    "Komedi"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 4.0,
+   "oySayisi": 1,
+   "platformlar": {
+    "flatrate": [
+     "Exxen"
+    ]
+   },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2026-12-31",
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -1078,8 +1168,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-24"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -1202,9 +1292,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5956,
-     "onceki7": 6198,
-     "degisim": 0.961
+     "son7": 5899,
+     "onceki7": 6384,
+     "degisim": 0.924
     },
     "en": null,
     "trEnOran": null
@@ -1413,8 +1503,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-24"
+   "sonrakiBolum": "2026-12-28",
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -1699,8 +1789,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": null
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -1740,47 +1830,7 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": null,
-   "sonBolum": "2026-12-10"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-325339",
-   "tmdbId": 325339,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Mutfak Masası",
-   "orijinalAd": "Mutfak Masası",
-   "yil": "2026",
-   "ozet": "Sağlıklı yaşam rutinlerinden tesisat krizlerine, bitmek bilmeyen 'biriyle tanışma' seanslarından topluca tuvalete gitme ritüellerine... Mutfak masası etrafında dönen bu absürt sohbette herkesin anlatacak bir derdi, birbirine atacak bir lafı var!",
-   "poster": "/52yhhclUiUGKbQHyzFBjtuzN3bj.jpg",
-   "arkaplan": "/bS1DwpaNQ8OZHlNgQiI9avx5N1e.jpg",
-   "turler": [
-    "Komedi"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 8.0,
-   "oySayisi": 1,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-20"
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -1821,6 +1871,46 @@ SAHNE_GUN({
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-23"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-325339",
+   "tmdbId": 325339,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Mutfak Masası",
+   "orijinalAd": "Mutfak Masası",
+   "yil": "2026",
+   "ozet": "Sağlıklı yaşam rutinlerinden tesisat krizlerine, bitmek bilmeyen 'biriyle tanışma' seanslarından topluca tuvalete gitme ritüellerine... Mutfak masası etrafında dönen bu absürt sohbette herkesin anlatacak bir derdi, birbirine atacak bir lafı var!",
+   "poster": "/52yhhclUiUGKbQHyzFBjtuzN3bj.jpg",
+   "arkaplan": "/bS1DwpaNQ8OZHlNgQiI9avx5N1e.jpg",
+   "turler": [
+    "Komedi"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 8.0,
+   "oySayisi": 1,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-20"
   },
   {
    "goster": true,
@@ -1889,7 +1979,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.029,
-   "oySayisi": 11281,
+   "oySayisi": 11282,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -1902,14 +1992,14 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 119,
-     "onceki7": 188,
-     "degisim": 0.633
+     "son7": 116,
+     "onceki7": 154,
+     "degisim": 0.753
     },
     "en": {
-     "son7": 34652,
-     "onceki7": 41144,
-     "degisim": 0.842
+     "son7": 33712,
+     "onceki7": 40717,
+     "degisim": 0.828
     },
     "trEnOran": 0.0034
    },
@@ -1942,8 +2032,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.386,
-   "oySayisi": 2403,
+   "puan": 8.388,
+   "oySayisi": 2407,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -1956,14 +2046,14 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 28,
-     "onceki7": 34,
-     "degisim": 0.824
+     "son7": 31,
+     "onceki7": 31,
+     "degisim": 1.0
     },
     "en": {
-     "son7": 102062,
-     "onceki7": 136875,
-     "degisim": 0.746
+     "son7": 98025,
+     "onceki7": 133570,
+     "degisim": 0.734
     },
     "trEnOran": 0.0003
    },
@@ -2008,16 +2098,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 31,
-     "onceki7": 29,
-     "degisim": 1.069
+     "son7": 33,
+     "onceki7": 27,
+     "degisim": 1.222
     },
     "en": {
-     "son7": 3034,
-     "onceki7": 3696,
-     "degisim": 0.821
+     "son7": 3015,
+     "onceki7": 3690,
+     "degisim": 0.817
     },
-    "trEnOran": 0.0102
+    "trEnOran": 0.0109
    },
    "sonrakiBolum": "2026-12-28",
    "sonBolum": "2026-12-21"
@@ -2048,7 +2138,7 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.564,
+   "puan": 8.565,
    "oySayisi": 849,
    "platformlar": {
     "flatrate": [
@@ -2062,16 +2152,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 263,
-     "onceki7": 274,
-     "degisim": 0.96
+     "son7": 277,
+     "onceki7": 258,
+     "degisim": 1.074
     },
     "en": {
-     "son7": 109386,
-     "onceki7": 90432,
-     "degisim": 1.21
+     "son7": 111141,
+     "onceki7": 91631,
+     "degisim": 1.213
     },
-    "trEnOran": 0.0024
+    "trEnOran": 0.0025
    },
    "sonrakiBolum": "2026-12-27",
    "sonBolum": "2026-12-20"
@@ -2101,8 +2191,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.185,
-   "oySayisi": 257,
+   "puan": 7.184,
+   "oySayisi": 258,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2116,9 +2206,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 50449,
-     "onceki7": 58089,
-     "degisim": 0.868
+     "son7": 49820,
+     "onceki7": 56971,
+     "degisim": 0.874
     },
     "trEnOran": null
    },
@@ -2167,9 +2257,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 1530,
-     "onceki7": 1564,
-     "degisim": 0.978
+     "son7": 1553,
+     "onceki7": 1542,
+     "degisim": 1.007
     },
     "trEnOran": null
    },
@@ -2219,9 +2309,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 192421,
-     "onceki7": 145855,
-     "degisim": 1.319
+     "son7": 190305,
+     "onceki7": 149606,
+     "degisim": 1.272
     },
     "trEnOran": null
    },
@@ -2254,7 +2344,7 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 8.7,
+   "puan": 8.677,
    "oySayisi": 741,
    "platformlar": {
     "ads": [
@@ -2272,14 +2362,62 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 14817,
-     "onceki7": 10829,
-     "degisim": 1.368
+     "son7": 13912,
+     "onceki7": 11569,
+     "degisim": 1.203
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2027-04-02",
    "sonBolum": "2026-12-18"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-256726",
+   "tmdbId": 256726,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Tantara",
+   "orijinalAd": "천천히 강렬하게",
+   "yil": "2026",
+   "ozet": "Mütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
+   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+   "arkaplan": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "puan": 7.8,
+   "oySayisi": 25,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q132191008",
+   "wiki": {
+    "tr": null,
+    "en": "Tantara (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 53683,
+     "onceki7": 89228,
+     "degisim": 0.602
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -2306,8 +2444,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.5,
-   "oySayisi": 1635,
+   "puan": 7.517,
+   "oySayisi": 1636,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -2320,14 +2458,14 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 70,
-     "onceki7": 65,
-     "degisim": 1.077
+     "son7": 114,
+     "onceki7": 57,
+     "degisim": 2.0
     },
     "en": {
-     "son7": 59594,
-     "onceki7": 23938,
-     "degisim": 2.49
+     "son7": 92979,
+     "onceki7": 25342,
+     "degisim": 3.669
     },
     "trEnOran": 0.0012
    },
@@ -2360,8 +2498,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.673,
-   "oySayisi": 26,
+   "puan": 8.444,
+   "oySayisi": 27,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2375,112 +2513,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 139457,
-     "onceki7": 32678,
-     "degisim": 4.268
+     "son7": 132845,
+     "onceki7": 50158,
+     "degisim": 2.649
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-292741",
-   "tmdbId": 292741,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Nocturne",
-   "orijinalAd": "Nocturne",
-   "yil": "2026",
-   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri, beklenmedik şekilde sağ bulununca dedektif Jonah Lynn, hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer, cevaplara ulaşmak için gizlice katilin yanına sızar.",
-   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-   "arkaplan": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-   "turler": [
-    "Suç",
-    "Dram",
-    "Gizem"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.5,
-   "oySayisi": 121,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q140607658",
-   "wiki": {
-    "tr": null,
-    "en": "Nocturne (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 152476,
-     "onceki7": 140679,
-     "degisim": 1.084
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-24"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-256726",
-   "tmdbId": 256726,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Tantara",
-   "orijinalAd": "천천히 강렬하게",
-   "yil": "2026",
-   "ozet": "Mütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
-   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-   "arkaplan": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "puan": 7.8,
-   "oySayisi": 22,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q132191008",
-   "wiki": {
-    "tr": null,
-    "en": "Tantara (TV series)"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 54418,
-     "onceki7": 92882,
-     "degisim": 0.586
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": "2027-01-01",
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -2523,17 +2563,67 @@ SAHNE_GUN({
    "ilgi": {
     "tr": {
      "son7": 14,
-     "onceki7": 26,
-     "degisim": 0.538
+     "onceki7": 21,
+     "degisim": 0.667
     },
     "en": {
-     "son7": 1531,
-     "onceki7": 2036,
-     "degisim": 0.752
+     "son7": 1499,
+     "onceki7": 2033,
+     "degisim": 0.737
     },
-    "trEnOran": 0.0091
+    "trEnOran": 0.0093
    },
    "sonrakiBolum": "2026-12-29",
+   "sonBolum": "2026-12-22"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-292741",
+   "tmdbId": 292741,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Nocturne",
+   "orijinalAd": "Nocturne",
+   "yil": "2026",
+   "ozet": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri, beklenmedik şekilde sağ bulununca dedektif Jonah Lynn, hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer, cevaplara ulaşmak için gizlice katilin yanına sızar.",
+   "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "arkaplan": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+   "turler": [
+    "Suç",
+    "Dram",
+    "Gizem"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.567,
+   "oySayisi": 126,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q140607658",
+   "wiki": {
+    "tr": null,
+    "en": "Nocturne (TV series)"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 148155,
+     "onceki7": 138550,
+     "degisim": 1.069
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
    "sonBolum": "2026-12-22"
   },
   {
@@ -2561,8 +2651,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.428,
-   "oySayisi": 1108,
+   "puan": 7.427,
+   "oySayisi": 1110,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2576,66 +2666,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 74554,
-     "onceki7": 85411,
-     "degisim": 0.873
+     "son7": 73932,
+     "onceki7": 83490,
+     "degisim": 0.886
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-27",
    "sonBolum": "2026-12-20"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-1549",
-   "tmdbId": 1549,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "WWE Friday Night SmackDown",
-   "orijinalAd": "WWE Friday Night SmackDown",
-   "yil": "1999",
-   "ozet": null,
-   "poster": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
-   "arkaplan": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 7.4,
-   "oySayisi": 198,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q35622",
-   "wiki": {
-    "tr": "WWE SmackDown",
-    "en": "WWE SmackDown"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 44,
-     "onceki7": 55,
-     "degisim": 0.8
-    },
-    "en": {
-     "son7": 2114,
-     "onceki7": 2287,
-     "degisim": 0.924
-    },
-    "trEnOran": 0.0208
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -2663,8 +2701,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 6.182,
-   "oySayisi": 66,
+   "puan": 6.1,
+   "oySayisi": 70,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2678,14 +2716,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 52311,
-     "onceki7": 48669,
+     "son7": 52160,
+     "onceki7": 48502,
      "degisim": 1.075
     },
     "trEnOran": null
    },
    "sonrakiBolum": null,
-   "sonBolum": "2026-12-23"
+   "sonBolum": "2026-12-22"
   },
   {
    "goster": false,
@@ -2732,6 +2770,58 @@ SAHNE_GUN({
    "sonBolum": "2026-12-20"
   },
   {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-1549",
+   "tmdbId": 1549,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "WWE Friday Night SmackDown",
+   "orijinalAd": "WWE Friday Night SmackDown",
+   "yil": "1999",
+   "ozet": null,
+   "poster": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+   "arkaplan": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 7.4,
+   "oySayisi": 198,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q35622",
+   "wiki": {
+    "tr": "WWE SmackDown",
+    "en": "WWE SmackDown"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 50,
+     "onceki7": 48,
+     "degisim": 1.042
+    },
+    "en": {
+     "son7": 2131,
+     "onceki7": 2158,
+     "degisim": 0.987
+    },
+    "trEnOran": 0.0235
+   },
+   "sonrakiBolum": "2027-01-01",
+   "sonBolum": "2026-12-25"
+  },
+  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": true,
@@ -2772,14 +2862,65 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 628,
-     "onceki7": 553,
-     "degisim": 1.136
+     "son7": 616,
+     "onceki7": 564,
+     "degisim": 1.092
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-27",
    "sonBolum": "2026-12-20"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-105009",
+   "tmdbId": 105009,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Tokyo Revengers",
+   "orijinalAd": "東京リベンジャーズ",
+   "yil": "2021",
+   "ozet": "Takemichi Hanagaki, hayatındaki umutsuzluğun mutlak çukurlarına ulaşan bir freelancer. Şimdiye kadar yaşadığı tek kız arkadaşı, Hinata Tachibana, Acımasız Tokyo Manji Çetesi tarafından öldürüldüğünü öğrendi. Ölümünü duyduktan sonraki gün, istasyon platformunda duruyor ve bir insan sürüsü tarafından parçalara itiliyor. Ölmek üzere olduğunu düşünen gözlerini kapattı, ama gözlerini geri açtığında, bir şekilde 12 yıl içinde geri döndü. Şimdi hayatının en iyi günlerini yaşadığını, Takemichi hayatından intikam almaya karar verdi.",
+   "poster": "/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
+   "arkaplan": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+   "turler": [
+    "Animasyon",
+    "Aksiyon & Macera",
+    "Suç",
+    "Dram"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 8.4,
+   "oySayisi": 1399,
+   "platformlar": {
+    "ads": [
+     "Crunchyroll"
+    ],
+    "flatrate": [
+     "Disney Plus",
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q100255568",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -2806,8 +2947,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.348,
-   "oySayisi": 165,
+   "puan": 7.352,
+   "oySayisi": 166,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2821,9 +2962,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 38923,
-     "onceki7": 40534,
-     "degisim": 0.96
+     "son7": 37442,
+     "onceki7": 41707,
+     "degisim": 0.898
     },
     "trEnOran": null
    },
@@ -2873,69 +3014,18 @@ SAHNE_GUN({
    "ilgi": {
     "tr": {
      "son7": 18,
-     "onceki7": 47,
-     "degisim": 0.383
+     "onceki7": 40,
+     "degisim": 0.45
     },
     "en": {
-     "son7": 12577,
-     "onceki7": 18018,
-     "degisim": 0.698
+     "son7": 12522,
+     "onceki7": 17033,
+     "degisim": 0.735
     },
     "trEnOran": 0.0014
    },
    "sonrakiBolum": "2026-12-28",
    "sonBolum": "2026-12-22"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-105009",
-   "tmdbId": 105009,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Tokyo Revengers",
-   "orijinalAd": "東京リベンジャーズ",
-   "yil": "2021",
-   "ozet": "Takemichi Hanagaki, hayatındaki umutsuzluğun mutlak çukurlarına ulaşan bir freelancer. Şimdiye kadar yaşadığı tek kız arkadaşı, Hinata Tachibana, Acımasız Tokyo Manji Çetesi tarafından öldürüldüğünü öğrendi. Ölümünü duyduktan sonraki gün, istasyon platformunda duruyor ve bir insan sürüsü tarafından parçalara itiliyor. Ölmek üzere olduğunu düşünen gözlerini kapattı, ama gözlerini geri açtığında, bir şekilde 12 yıl içinde geri döndü. Şimdi hayatının en iyi günlerini yaşadığını, Takemichi hayatından intikam almaya karar verdi.",
-   "poster": "/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-   "arkaplan": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-   "turler": [
-    "Animasyon",
-    "Aksiyon & Macera",
-    "Suç",
-    "Dram"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 8.405,
-   "oySayisi": 1398,
-   "platformlar": {
-    "ads": [
-     "Crunchyroll"
-    ],
-    "flatrate": [
-     "Disney Plus",
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q100255568",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": true,
@@ -2975,16 +3065,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 501,
-     "onceki7": 124,
-     "degisim": 4.04
+     "son7": 478,
+     "onceki7": 169,
+     "degisim": 2.828
     },
     "en": {
-     "son7": 22582,
-     "onceki7": 17018,
-     "degisim": 1.327
+     "son7": 20536,
+     "onceki7": 20038,
+     "degisim": 1.025
     },
-    "trEnOran": 0.0222
+    "trEnOran": 0.0233
    },
    "sonrakiBolum": "2026-12-30",
    "sonBolum": "2026-12-23"
@@ -3015,7 +3105,7 @@ SAHNE_GUN({
    "ulkeler": [
     "CN"
    ],
-   "puan": 8.644,
+   "puan": 8.6,
    "oySayisi": 52,
    "platformlar": {
     "flatrate": [
@@ -3059,8 +3149,8 @@ SAHNE_GUN({
    "ulkeler": [
     "DE"
    ],
-   "puan": 8.278,
-   "oySayisi": 709,
+   "puan": 8.279,
+   "oySayisi": 710,
    "platformlar": {
     "flatrate": [
      "Amazon Prime Video"
@@ -3073,16 +3163,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 80,
-     "onceki7": 96,
-     "degisim": 0.833
+     "son7": 65,
+     "onceki7": 100,
+     "degisim": 0.65
     },
     "en": {
-     "son7": 21098,
-     "onceki7": 22786,
-     "degisim": 0.926
+     "son7": 20620,
+     "onceki7": 22078,
+     "degisim": 0.934
     },
-    "trEnOran": 0.0038
+    "trEnOran": 0.0032
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-23"
@@ -3172,9 +3262,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 2288,
-     "onceki7": 2743,
-     "degisim": 0.834
+     "son7": 2283,
+     "onceki7": 2624,
+     "degisim": 0.87
     },
     "trEnOran": null
    },
@@ -3342,7 +3432,7 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 9.604,
+   "puan": 9.6,
    "oySayisi": 453,
    "platformlar": {
     "flatrate": [
@@ -3357,9 +3447,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 13278,
-     "onceki7": 12434,
-     "degisim": 1.068
+     "son7": 13391,
+     "onceki7": 12381,
+     "degisim": 1.082
     },
     "trEnOran": null
    },
@@ -3393,7 +3483,7 @@ SAHNE_GUN({
    "ulkeler": [
     "JP"
    ],
-   "puan": 8.1,
+   "puan": 8.074,
    "oySayisi": 210,
    "platformlar": {
     "flatrate": [
@@ -3408,9 +3498,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 4348,
-     "onceki7": 3120,
-     "degisim": 1.394
+     "son7": 4471,
+     "onceki7": 3149,
+     "degisim": 1.42
     },
     "trEnOran": null
    },
@@ -3460,9 +3550,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 2884,
-     "onceki7": 2802,
-     "degisim": 1.029
+     "son7": 2933,
+     "onceki7": 2738,
+     "degisim": 1.071
     },
     "trEnOran": null
    },
@@ -3509,13 +3599,57 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 5588,
-     "onceki7": 5251,
-     "degisim": 1.064
+     "son7": 5582,
+     "onceki7": 5263,
+     "degisim": 1.061
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-26",
+   "sonBolum": "2026-12-19"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-17964",
+   "tmdbId": 17964,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "சூப்பர் சிங்கர்",
+   "orijinalAd": "சூப்பர் சிங்கர்",
+   "yil": "2006",
+   "ozet": null,
+   "poster": "/vThkUfJOferJ69yuCCniB7AFRT8.jpg",
+   "arkaplan": "/v7gHGoOMxilXGWt6i9AzXvYw6N4.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "IN"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {
+    "flatrate": [
+     "Sun Nxt"
+    ]
+   },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
    "sonBolum": "2026-12-19"
   },
   {
@@ -3558,14 +3692,60 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 37285,
-     "onceki7": 25937,
-     "degisim": 1.438
+     "son7": 39257,
+     "onceki7": 24948,
+     "degisim": 1.574
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-31",
    "sonBolum": "2026-12-24"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-200777",
+   "tmdbId": 200777,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "The Iceblade Sorcerer Shall Rule the World",
+   "orijinalAd": "冰剣の魔術師が世界を統べる",
+   "yil": "2023",
+   "ozet": "Herkes ülkeye zafer getiren en güçlü asker olan Buzbıçaklı Büyücüyü bilir ancak çok azı onu gerçek ismi olan Ray White ile tanır. Kanlı bir savaş atlattıktan sonra Ray, Arnold Akademisine kayıt olup daha önce hiç sahip olmadığı bir lüks olan normal bir hayat yaşama şansını elde etmeye hazırdır. Bu şansını kaybetmemek için Buzbıçaklı Büyücü namını bir sır olarak saklar ancak geçmişin izleri onun peşini henüz bırakmamıştır.Halktan gelen biri olduğu için dışlansa da Ray, gururlu ama nazik bir kişi olan Amelia Rose ile, kas kafalı biri olan Evy Armstrong ile ve utangaç bir kitap kurdu olan Elisa ile arkadaş olur. Ancak, akademi duvarlarında bir komplo baş kaldırmaya başlamıştır ve Ray de bu amaçları belirsiz olan casusu yakalamak ile görevlendirilmiştir. Yeni edindiği arkadaşlarını ve değer verdiği kişileri korumak için Ray, geçmişiyle yüzleşmesi bile de gerekse, elinden geleni yapacaktır.",
+   "poster": "/qk6QH7pC9hddvw5ltgP4i47onyF.jpg",
+   "arkaplan": "/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
+   "turler": [
+    "Animasyon",
+    "Aksiyon & Macera",
+    "Bilim Kurgu & Fantazi"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.0,
+   "oySayisi": 70,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q111744485",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": false,
@@ -3582,7 +3762,7 @@ SAHNE_GUN({
    "ad": "기프트",
    "orijinalAd": "기프트",
    "yil": "2026",
-   "ozet": null,
+   "ozet": "Zor durumdaki bir antrenör, beyzbol yeteneklerini tahmin etme konusunda esrarengiz bir beceri kazanınca başarısız bir lise takımını zafere taşıma görevini üstlenir.",
    "poster": "/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
    "arkaplan": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
    "turler": [
@@ -3606,9 +3786,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 16284,
-     "onceki7": 21127,
-     "degisim": 0.771
+     "son7": 16254,
+     "onceki7": 20379,
+     "degisim": 0.798
     },
     "trEnOran": null
    },
@@ -3930,14 +4110,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 9154,
-     "onceki7": 9998,
-     "degisim": 0.916
+     "son7": 9076,
+     "onceki7": 9742,
+     "degisim": 0.932
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": "2027-01-01",
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": true,
@@ -3979,60 +4159,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 9110,
-     "onceki7": 12340,
-     "degisim": 0.738
+     "son7": 9137,
+     "onceki7": 11709,
+     "degisim": 0.78
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2026-12-30",
    "sonBolum": "2026-12-24"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-200777",
-   "tmdbId": 200777,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "The Iceblade Sorcerer Shall Rule the World",
-   "orijinalAd": "冰剣の魔術師が世界を統べる",
-   "yil": "2023",
-   "ozet": "Herkes ülkeye zafer getiren en güçlü asker olan Buzbıçaklı Büyücüyü bilir ancak çok azı onu gerçek ismi olan Ray White ile tanır. Kanlı bir savaş atlattıktan sonra Ray, Arnold Akademisine kayıt olup daha önce hiç sahip olmadığı bir lüks olan normal bir hayat yaşama şansını elde etmeye hazırdır. Bu şansını kaybetmemek için Buzbıçaklı Büyücü namını bir sır olarak saklar ancak geçmişin izleri onun peşini henüz bırakmamıştır.Halktan gelen biri olduğu için dışlansa da Ray, gururlu ama nazik bir kişi olan Amelia Rose ile, kas kafalı biri olan Evy Armstrong ile ve utangaç bir kitap kurdu olan Elisa ile arkadaş olur. Ancak, akademi duvarlarında bir komplo baş kaldırmaya başlamıştır ve Ray de bu amaçları belirsiz olan casusu yakalamak ile görevlendirilmiştir. Yeni edindiği arkadaşlarını ve değer verdiği kişileri korumak için Ray, geçmişiyle yüzleşmesi bile de gerekse, elinden geleni yapacaktır.",
-   "poster": "/qk6QH7pC9hddvw5ltgP4i47onyF.jpg",
-   "arkaplan": "/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
-   "turler": [
-    "Animasyon",
-    "Aksiyon & Macera",
-    "Bilim Kurgu & Fantazi"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.0,
-   "oySayisi": 70,
-   "platformlar": {
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q111744485",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
   },
   {
    "goster": false,
@@ -4081,51 +4215,6 @@ SAHNE_GUN({
    "sonBolum": "2026-12-20"
   },
   {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-205493",
-   "tmdbId": 205493,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "The Prince of Tennis II: U-17 World Cup",
-   "orijinalAd": "新テニスの王子様 U-17 WORLD CUP",
-   "yil": "2022",
-   "ozet": "Hikaye, Avustralya'nın Melbourne kentindeki KCC Arena'da gerçekleşen 17 Yaş Altı Dünya Kupası'nın açılışını takip ediyor. Uzun zamandır beklenen bu yarışmaya toplam 32 ülke katılıyor ve bunlardan sadece 16'sı final etabına katılmayı başarabilecek…",
-   "poster": "/etVlxcNUsJLE4qhJON3VwZSzwFW.jpg",
-   "arkaplan": "/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
-   "turler": [
-    "Animasyon",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.556,
-   "oySayisi": 9,
-   "platformlar": {
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-24"
-  },
-  {
    "goster": true,
    "kategori": null,
    "sinyalVar": true,
@@ -4164,13 +4253,13 @@ SAHNE_GUN({
    "ilgi": {
     "tr": {
      "son7": 0,
-     "onceki7": 2,
+     "onceki7": 1,
      "degisim": 0.0
     },
     "en": {
-     "son7": 464,
-     "onceki7": 1129,
-     "degisim": 0.411
+     "son7": 433,
+     "onceki7": 1134,
+     "degisim": 0.382
     },
     "trEnOran": null
    },
@@ -4223,6 +4312,51 @@ SAHNE_GUN({
    "sonBolum": "2026-12-19"
   },
   {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-205493",
+   "tmdbId": 205493,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "The Prince of Tennis II: U-17 World Cup",
+   "orijinalAd": "新テニスの王子様 U-17 WORLD CUP",
+   "yil": "2022",
+   "ozet": "Hikaye, Avustralya'nın Melbourne kentindeki KCC Arena'da gerçekleşen 17 Yaş Altı Dünya Kupası'nın açılışını takip ediyor. Uzun zamandır beklenen bu yarışmaya toplam 32 ülke katılıyor ve bunlardan sadece 16'sı final etabına katılmayı başarabilecek…",
+   "poster": "/etVlxcNUsJLE4qhJON3VwZSzwFW.jpg",
+   "arkaplan": "/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
+   "turler": [
+    "Animasyon",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.556,
+   "oySayisi": 9,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-24"
+  },
+  {
    "goster": true,
    "kategori": null,
    "sinyalVar": true,
@@ -4265,9 +4399,9 @@ SAHNE_GUN({
      "degisim": null
     },
     "en": {
-     "son7": 5045,
-     "onceki7": 5230,
-     "degisim": 0.965
+     "son7": 5607,
+     "onceki7": 5017,
+     "degisim": 1.118
     },
     "trEnOran": 0.0002
    },
@@ -4315,129 +4449,41 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2026-12-25",
-   "sonBolum": "2026-12-18"
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-25"
   },
   {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": false,
    "yeniSayilir": true,
-   "id": "dizi-332713",
-   "tmdbId": 332713,
+   "id": "dizi-300397",
+   "tmdbId": 300397,
    "tur": "dizi",
    "koken": "yabanci",
    "listeler": [
     "yabanci-dizi"
    ],
-   "ad": "南田南弁護士は天才肌",
-   "orijinalAd": "南田南弁護士は天才肌",
-   "yil": "2026",
+   "ad": "저스트 메이크업",
+   "orijinalAd": "저스트 메이크업",
+   "yil": "2025",
    "ozet": null,
-   "poster": "/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
-   "arkaplan": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.3,
-   "oySayisi": 13,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q141170750",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-28",
-   "sonBolum": "2026-12-21"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-90046",
-   "tmdbId": 90046,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "90 Day Fiancé: The Other Way",
-   "orijinalAd": "90 Day Fiancé: The Other Way",
-   "yil": "2019",
-   "ozet": null,
-   "poster": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
-   "arkaplan": "/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
+   "poster": "/i52kNsiMsoZHZ2RKXmYpFpo0Kgk.jpg",
+   "arkaplan": "/h7ggKNdLDCd358OcPGf7CgRyS93.jpg",
    "turler": [
     "Gerçeklik"
    ],
    "ulkeler": [
-    "US"
-   ],
-   "puan": 7.8,
-   "oySayisi": 34,
-   "platformlar": {
-    "flatrate": [
-     "HBO Max"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2026-12-27",
-   "sonBolum": "2026-12-20"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-237241",
-   "tmdbId": 237241,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Stick to Football",
-   "orijinalAd": "Stick to Football",
-   "yil": "2023",
-   "ozet": null,
-   "poster": "/7xWEcSD3o4L8ifkvEm30XfwUo3s.jpg",
-   "arkaplan": null,
-   "turler": [
-    "Talk"
-   ],
-   "ulkeler": [
-    "GB"
+    "KR"
    ],
    "puan": 0.0,
    "oySayisi": 0,
    "platformlar": {
     "flatrate": [
-     "Disney Plus"
+     "Amazon Prime Video"
     ]
    },
-   "wikidata": null,
+   "wikidata": "Q137583734",
    "wiki": {
     "tr": null,
     "en": null
@@ -4448,7 +4494,7 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": null,
-   "sonBolum": "2026-12-22"
+   "sonBolum": "2026-12-25"
   }
  ]
 });
