@@ -5,7 +5,7 @@ SAHNE_GUN({
   "bas": "2026-12-27",
   "bit": "2027-01-02"
  },
- "uretildi": "2027-01-02T01:00:23+03:00",
+ "uretildi": "2027-01-02T14:11:47+03:00",
  "kaynaklar": [
   {
    "ad": "TMDB",
@@ -17,10 +17,10 @@ SAHNE_GUN({
   }
  ],
  "sayim": {
-  "toplam": 97,
-  "turk": 46,
+  "toplam": 96,
+  "turk": 45,
   "yabanci": 51,
-  "gosterilen": 79,
+  "gosterilen": 78,
   "anime": 17,
   "wikiEslesen": 39,
   "ilgiVerisiOlan": 38,
@@ -28,47 +28,6 @@ SAHNE_GUN({
  },
  "hatalar": [],
  "yapimlar": [
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "film-1883770",
-   "tmdbId": 1883770,
-   "tur": "film",
-   "koken": "turk",
-   "listeler": [
-    "dijital-cikis"
-   ],
-   "ad": "Ata Demirer Gazinosu 2",
-   "orijinalAd": "Ata Demirer Gazinosu 2",
-   "yil": "2026",
-   "ozet": "Komedi Gazinosu formatını günümüzde ilk kez sahnelere taşıyan, mizahın yıldız adı Ata Demirer, Türk sanat müziğinden operaya, türkülerden pop müziğine, tavernadan arabeske kadar geniş bir repertuvar ve kahkaha dolu stand-up gösterisiyle \"Ata Demirer Gazinosu\"nu seyirciyle buluşturuyor!",
-   "poster": "/jySOr0OXY0op2RFzz7bf18MdUWZ.jpg",
-   "arkaplan": "/8FMlJdy06CSJVsUqz5iyWnravXB.jpg",
-   "turler": [
-    "Komedi",
-    "Müzik"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 7.0,
-   "oySayisi": 1,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": null
-  },
   {
    "goster": true,
    "kategori": null,
@@ -425,7 +384,7 @@ SAHNE_GUN({
     "TR"
    ],
    "puan": 8.7,
-   "oySayisi": 59,
+   "oySayisi": 60,
    "platformlar": {
     "ads": [
      "puhutv"
@@ -441,9 +400,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 4874,
-     "onceki7": 3602,
-     "degisim": 1.353
+     "son7": 4843,
+     "onceki7": 3735,
+     "degisim": 1.297
     },
     "en": null,
     "trEnOran": null
@@ -486,9 +445,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3501,
-     "onceki7": 3640,
-     "degisim": 0.962
+     "son7": 3534,
+     "onceki7": 3697,
+     "degisim": 0.956
     },
     "en": null,
     "trEnOran": null
@@ -532,9 +491,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3704,
-     "onceki7": 2981,
-     "degisim": 1.243
+     "son7": 3809,
+     "onceki7": 3026,
+     "degisim": 1.259
     },
     "en": null,
     "trEnOran": null
@@ -581,9 +540,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 1912,
-     "onceki7": 3580,
-     "degisim": 0.534
+     "son7": 1910,
+     "onceki7": 3161,
+     "degisim": 0.604
     },
     "en": null,
     "trEnOran": null
@@ -625,9 +584,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3826,
-     "onceki7": 3961,
-     "degisim": 0.966
+     "son7": 3824,
+     "onceki7": 4043,
+     "degisim": 0.946
     },
     "en": null,
     "trEnOran": null
@@ -675,9 +634,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 8313,
-     "onceki7": 7533,
-     "degisim": 1.104
+     "son7": 8791,
+     "onceki7": 7402,
+     "degisim": 1.188
     },
     "en": null,
     "trEnOran": null
@@ -720,15 +679,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 3531,
-     "onceki7": 3577,
-     "degisim": 0.987
+     "son7": 3146,
+     "onceki7": 3647,
+     "degisim": 0.863
     },
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -768,8 +727,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-29"
+   "sonrakiBolum": "2027-01-04",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -848,15 +807,15 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5450,
-     "onceki7": 4596,
-     "degisim": 1.186
+     "son7": 5683,
+     "onceki7": 4823,
+     "degisim": 1.178
     },
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -974,8 +933,8 @@ SAHNE_GUN({
    "ulkeler": [
     "TR"
    ],
-   "puan": 8.4,
-   "oySayisi": 10,
+   "puan": 8.444,
+   "oySayisi": 9,
    "platformlar": {},
    "wikidata": "Q100930223",
    "wiki": {
@@ -984,9 +943,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2373,
-     "onceki7": 1890,
-     "degisim": 1.256
+     "son7": 2386,
+     "onceki7": 1920,
+     "degisim": 1.243
     },
     "en": null,
     "trEnOran": null
@@ -1070,9 +1029,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 7653,
-     "onceki7": 4251,
-     "degisim": 1.8
+     "son7": 8077,
+     "onceki7": 4804,
+     "degisim": 1.681
     },
     "en": null,
     "trEnOran": null
@@ -1238,15 +1197,55 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 888,
-     "onceki7": 954,
-     "degisim": 0.931
+     "son7": 889,
+     "onceki7": 951,
+     "degisim": 0.935
     },
     "en": null,
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-07",
    "sonBolum": "2026-12-31"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-337982",
+   "tmdbId": 337982,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Hamal",
+   "orijinalAd": "Hamal",
+   "yil": "2027",
+   "ozet": "Hamal Kemal (Oktay Kaynarca) yıllardır Eminönü'nde ustası Derviş (Erdal Özyağcılar) ve hamal arkadaşları Son Kafile ile yük taşır. Ancak sırtındaki asıl yük, dünyanın onu Kemal olarak bildiği günlerden kalan büyük bir günahın ağırlığıdır. Ani bir ölüm, Kemal'i çıktığı karanlığın içine yeniden çağırır.",
+   "poster": "/4K6bmnrPDRlEYL2eC1RDVeEm4TF.jpg",
+   "arkaplan": "/3rH1KjViFMjdNad6S0Zihl9wm74.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -1334,9 +1333,9 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 5351,
-     "onceki7": 5956,
-     "degisim": 0.898
+     "son7": 5657,
+     "onceki7": 5899,
+     "degisim": 0.959
     },
     "en": null,
     "trEnOran": null
@@ -1463,8 +1462,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-31"
+   "sonrakiBolum": "2027-01-04",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -1505,6 +1504,47 @@ SAHNE_GUN({
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-07",
+   "sonBolum": "2026-12-31"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": false,
+   "id": "dizi-345247",
+   "tmdbId": 345247,
+   "tur": "dizi",
+   "koken": "turk",
+   "listeler": [
+    "turk-dizi"
+   ],
+   "ad": "Bi' Dinle",
+   "orijinalAd": "Bi' Dinle",
+   "yil": "2026",
+   "ozet": "Zeynep planlı, programlı ve biraz da takıntılı bir ilkokul öğretmenidir; Fikret ise özgür ruhlu ve biraz da çocuksu bir mühendistir. Bu yapıya sahip olan çiftin evliliği, neşe ve dolu günler de beraberinde gelir. Ancak günün sonunda bu değişir, onları uzaklaştırmak yerine birbirini takip eden bir çift hâline gelir. Çünkü sevginin, anlaşılmaktan çok duyulmaya ihtiyacı vardır.",
+   "poster": "/5nuAcaGeHaxuIajandOcbREVuEj.jpg",
+   "arkaplan": "/jcWy7stBiMkQ5MaDDvlmDsaoXRn.jpg",
+   "turler": [
+    "Aile",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {},
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
    "sonBolum": "2026-12-31"
   },
   {
@@ -1573,87 +1613,6 @@ SAHNE_GUN({
    ],
    "puan": 5.0,
    "oySayisi": 4,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-31"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-337982",
-   "tmdbId": 337982,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Hamal",
-   "orijinalAd": "Hamal",
-   "yil": "2027",
-   "ozet": "Hamal Kemal (Oktay Kaynarca) yıllardır Eminönü'nde ustası Derviş (Erdal Özyağcılar) ve hamal arkadaşları Son Kafile ile yük taşır. Ancak sırtındaki asıl yük, dünyanın onu Kemal olarak bildiği günlerden kalan büyük bir günahın ağırlığıdır. Ani bir ölüm, Kemal'i çıktığı karanlığın içine yeniden çağırır.",
-   "poster": "/4K6bmnrPDRlEYL2eC1RDVeEm4TF.jpg",
-   "arkaplan": "/v79tzKpUVePmkv1xtNoutTGAiJr.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {},
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": null
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": false,
-   "id": "dizi-345247",
-   "tmdbId": 345247,
-   "tur": "dizi",
-   "koken": "turk",
-   "listeler": [
-    "turk-dizi"
-   ],
-   "ad": "Bi' Dinle",
-   "orijinalAd": "Bi' Dinle",
-   "yil": "2026",
-   "ozet": "Zeynep planlı, programlı ve biraz da takıntılı bir ilkokul öğretmenidir; Fikret ise özgür ruhlu ve biraz da çocuksu bir mühendistir. Bu yapıya sahip olan çiftin evliliği, neşe ve dolu günler de beraberinde gelir. Ancak günün sonunda bu değişir, onları uzaklaştırmak yerine birbirini takip eden bir çift hâline gelir. Çünkü sevginin, anlaşılmaktan çok duyulmaya ihtiyacı vardır.",
-   "poster": "/5nuAcaGeHaxuIajandOcbREVuEj.jpg",
-   "arkaplan": "/jcWy7stBiMkQ5MaDDvlmDsaoXRn.jpg",
-   "turler": [
-    "Aile",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
    "platformlar": {},
    "wikidata": null,
    "wiki": {
@@ -1909,8 +1868,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-05-08"
+   "sonrakiBolum": null,
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -1990,8 +1949,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": null
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -2019,8 +1978,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.4,
-   "oySayisi": 2421,
+   "puan": 8.388,
+   "oySayisi": 2427,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -2033,14 +1992,14 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 21,
-     "onceki7": 28,
-     "degisim": 0.75
+     "son7": 22,
+     "onceki7": 31,
+     "degisim": 0.71
     },
     "en": {
-     "son7": 103716,
-     "onceki7": 102062,
-     "degisim": 1.016
+     "son7": 109344,
+     "onceki7": 98025,
+     "degisim": 1.115
     },
     "trEnOran": 0.0002
    },
@@ -2073,7 +2032,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 8.03,
-   "oySayisi": 11302,
+   "oySayisi": 11307,
    "platformlar": {
     "flatrate": [
      "Disney Plus"
@@ -2086,16 +2045,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 107,
-     "onceki7": 119,
-     "degisim": 0.899
+     "son7": 117,
+     "onceki7": 116,
+     "degisim": 1.009
     },
     "en": {
-     "son7": 32432,
-     "onceki7": 34652,
-     "degisim": 0.936
+     "son7": 32226,
+     "onceki7": 33712,
+     "degisim": 0.956
     },
-    "trEnOran": 0.0033
+    "trEnOran": 0.0036
    },
    "sonrakiBolum": "2027-02-21",
    "sonBolum": "2026-12-27"
@@ -2140,66 +2099,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 61530,
-     "onceki7": 50449,
-     "degisim": 1.22
+     "son7": 65216,
+     "onceki7": 49820,
+     "degisim": 1.309
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-05",
    "sonBolum": "2026-12-29"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-4656",
-   "tmdbId": 4656,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "WWE Raw",
-   "orijinalAd": "Raw",
-   "yil": "1993",
-   "ozet": "WWE Raw, Pazartesi geceleri, WWE'nin hazırladığı, ABD'de USA Network kanalında yayınlanan profesyonel güreş programıdır.",
-   "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-   "arkaplan": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "puan": 6.67,
-   "oySayisi": 396,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q111918477",
-   "wiki": {
-    "tr": "WWE Raw",
-    "en": "WWE Raw"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 24,
-     "onceki7": 31,
-     "degisim": 0.774
-    },
-    "en": {
-     "son7": 3502,
-     "onceki7": 3034,
-     "degisim": 1.154
-    },
-    "trEnOran": 0.0069
-   },
-   "sonrakiBolum": "2027-01-04",
-   "sonBolum": "2026-12-28"
   },
   {
    "goster": true,
@@ -2227,8 +2134,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.577,
-   "oySayisi": 870,
+   "puan": 8.6,
+   "oySayisi": 872,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2241,19 +2148,71 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 239,
-     "onceki7": 263,
-     "degisim": 0.909
+     "son7": 241,
+     "onceki7": 277,
+     "degisim": 0.87
     },
     "en": {
-     "son7": 116095,
-     "onceki7": 109386,
-     "degisim": 1.061
+     "son7": 124052,
+     "onceki7": 111141,
+     "degisim": 1.116
     },
-    "trEnOran": 0.0021
+    "trEnOran": 0.0019
    },
    "sonrakiBolum": "2027-01-03",
    "sonBolum": "2026-12-27"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-4656",
+   "tmdbId": 4656,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "WWE Raw",
+   "orijinalAd": "Raw",
+   "yil": "1993",
+   "ozet": "WWE Raw, Pazartesi geceleri, WWE'nin hazırladığı, ABD'de USA Network kanalında yayınlanan profesyonel güreş programıdır.",
+   "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "arkaplan": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "puan": 6.7,
+   "oySayisi": 396,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q111918477",
+   "wiki": {
+    "tr": "WWE Raw",
+    "en": "WWE Raw"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 28,
+     "onceki7": 33,
+     "degisim": 0.848
+    },
+    "en": {
+     "son7": 3617,
+     "onceki7": 3015,
+     "degisim": 1.2
+    },
+    "trEnOran": 0.0077
+   },
+   "sonrakiBolum": "2027-01-04",
+   "sonBolum": "2026-12-28"
   },
   {
    "goster": false,
@@ -2343,9 +2302,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 709,
-     "onceki7": 628,
-     "degisim": 1.129
+     "son7": 782,
+     "onceki7": 616,
+     "degisim": 1.269
     },
     "trEnOran": null
    },
@@ -2468,8 +2427,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 8.3,
-   "oySayisi": 37,
+   "puan": 8.0,
+   "oySayisi": 40,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -2483,14 +2442,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 104124,
-     "onceki7": 139457,
-     "degisim": 0.747
+     "son7": 104987,
+     "onceki7": 132845,
+     "degisim": 0.79
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -2518,7 +2477,7 @@ SAHNE_GUN({
     "US"
    ],
    "puan": 7.4,
-   "oySayisi": 1114,
+   "oySayisi": 1115,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -2532,9 +2491,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 89485,
-     "onceki7": 74554,
-     "degisim": 1.2
+     "son7": 96589,
+     "onceki7": 73932,
+     "degisim": 1.306
     },
     "trEnOran": null
    },
@@ -2581,16 +2540,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 13,
+     "son7": 14,
      "onceki7": 14,
-     "degisim": 0.929
+     "degisim": 1.0
     },
     "en": {
-     "son7": 1508,
-     "onceki7": 1531,
-     "degisim": 0.985
+     "son7": 1547,
+     "onceki7": 1499,
+     "degisim": 1.032
     },
-    "trEnOran": 0.0086
+    "trEnOran": 0.009
    },
    "sonrakiBolum": "2027-01-05",
    "sonBolum": "2026-12-29"
@@ -2622,8 +2581,8 @@ SAHNE_GUN({
    "ulkeler": [
     "KR"
    ],
-   "puan": 8.11,
-   "oySayisi": 223,
+   "puan": 8.118,
+   "oySayisi": 224,
    "platformlar": {
     "flatrate": [
      "Netflix",
@@ -2637,16 +2596,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 34,
+     "son7": 32,
      "onceki7": 18,
-     "degisim": 1.889
+     "degisim": 1.778
     },
     "en": {
-     "son7": 14098,
-     "onceki7": 12577,
-     "degisim": 1.121
+     "son7": 14393,
+     "onceki7": 12522,
+     "degisim": 1.149
     },
-    "trEnOran": 0.0024
+    "trEnOran": 0.0022
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-28"
@@ -2737,9 +2696,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 52703,
-     "onceki7": 38923,
-     "degisim": 1.354
+     "son7": 57267,
+     "onceki7": 37442,
+     "degisim": 1.529
     },
     "trEnOran": null
    },
@@ -2830,9 +2789,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 22869,
-     "onceki7": 16284,
-     "degisim": 1.404
+     "son7": 23628,
+     "onceki7": 16254,
+     "degisim": 1.454
     },
     "trEnOran": null
    },
@@ -2880,65 +2839,13 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 13241,
-     "onceki7": 13278,
-     "degisim": 0.997
+     "son7": 13439,
+     "onceki7": 13391,
+     "degisim": 1.004
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-03",
-   "sonBolum": "2026-12-27"
-  },
-  {
-   "goster": false,
-   "kategori": "anime",
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-306721",
-   "tmdbId": 306721,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "名探偵プリキュア！",
-   "orijinalAd": "名探偵プリキュア！",
-   "yil": "2026",
-   "ozet": null,
-   "poster": "/zuPQ9R5x17EM6xEA37TLRkL2BGD.jpg",
-   "arkaplan": "/bOgsRcvQcetWXtVnPgKtYYf9aSV.jpg",
-   "turler": [
-    "Animasyon",
-    "Çocuklar",
-    "Aksiyon & Macera",
-    "Komedi",
-    "Bilim Kurgu & Fantazi"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "puan": 7.6,
-   "oySayisi": 8,
-   "platformlar": {
-    "flatrate": [
-     "Crunchyroll"
-    ]
-   },
-   "wikidata": "Q137043351",
-   "wiki": {
-    "tr": null,
-    "en": "Star Detective Precure!"
-   },
-   "ilgi": {
-    "tr": null,
-    "en": {
-     "son7": 3710,
-     "onceki7": 2884,
-     "degisim": 1.286
-    },
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2027-01-10",
    "sonBolum": "2026-12-27"
   },
   {
@@ -2981,9 +2888,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 2465,
-     "onceki7": 2288,
-     "degisim": 1.077
+     "son7": 2563,
+     "onceki7": 2283,
+     "degisim": 1.123
     },
     "trEnOran": null
    },
@@ -3028,19 +2935,71 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 77,
-     "onceki7": 501,
-     "degisim": 0.154
+     "son7": 60,
+     "onceki7": 478,
+     "degisim": 0.126
     },
     "en": {
-     "son7": 16792,
-     "onceki7": 22582,
-     "degisim": 0.744
+     "son7": 17015,
+     "onceki7": 20536,
+     "degisim": 0.829
     },
-    "trEnOran": 0.0046
+    "trEnOran": 0.0035
    },
    "sonrakiBolum": "2027-01-06",
    "sonBolum": "2026-12-30"
+  },
+  {
+   "goster": false,
+   "kategori": "anime",
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-306721",
+   "tmdbId": 306721,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "名探偵プリキュア！",
+   "orijinalAd": "名探偵プリキュア！",
+   "yil": "2026",
+   "ozet": null,
+   "poster": "/zuPQ9R5x17EM6xEA37TLRkL2BGD.jpg",
+   "arkaplan": "/bOgsRcvQcetWXtVnPgKtYYf9aSV.jpg",
+   "turler": [
+    "Animasyon",
+    "Çocuklar",
+    "Aksiyon & Macera",
+    "Komedi",
+    "Bilim Kurgu & Fantazi"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "puan": 7.6,
+   "oySayisi": 8,
+   "platformlar": {
+    "flatrate": [
+     "Crunchyroll"
+    ]
+   },
+   "wikidata": "Q137043351",
+   "wiki": {
+    "tr": null,
+    "en": "Star Detective Precure!"
+   },
+   "ilgi": {
+    "tr": null,
+    "en": {
+     "son7": 3863,
+     "onceki7": 2933,
+     "degisim": 1.317
+    },
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2027-01-10",
+   "sonBolum": "2026-12-27"
   },
   {
    "goster": true,
@@ -3083,9 +3042,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 44703,
-     "onceki7": 4032,
-     "degisim": 11.087
+     "son7": 55612,
+     "onceki7": 4441,
+     "degisim": 12.522
     },
     "trEnOran": null
    },
@@ -3130,19 +3089,19 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 73,
-     "onceki7": 44,
-     "degisim": 1.659
+     "son7": 72,
+     "onceki7": 50,
+     "degisim": 1.44
     },
     "en": {
-     "son7": 2308,
-     "onceki7": 2114,
-     "degisim": 1.092
+     "son7": 2380,
+     "onceki7": 2131,
+     "degisim": 1.117
     },
-    "trEnOran": 0.0316
+    "trEnOran": 0.0303
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": false,
@@ -3215,8 +3174,8 @@ SAHNE_GUN({
    "ulkeler": [
     "US"
    ],
-   "puan": 7.3,
-   "oySayisi": 385,
+   "puan": 7.262,
+   "oySayisi": 387,
    "platformlar": {
     "flatrate": [
      "TV+"
@@ -3230,9 +3189,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 24506,
-     "onceki7": 14908,
-     "degisim": 1.644
+     "son7": 26544,
+     "onceki7": 15767,
+     "degisim": 1.684
     },
     "trEnOran": null
    },
@@ -3279,9 +3238,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 7061,
-     "onceki7": 5588,
-     "degisim": 1.264
+     "son7": 7267,
+     "onceki7": 5582,
+     "degisim": 1.302
     },
     "trEnOran": null
    },
@@ -3313,8 +3272,8 @@ SAHNE_GUN({
    "ulkeler": [
     "GB"
    ],
-   "puan": 7.5,
-   "oySayisi": 340,
+   "puan": 7.462,
+   "oySayisi": 341,
    "platformlar": {
     "flatrate": [
      "TOD TV"
@@ -3328,9 +3287,9 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 33468,
-     "onceki7": 37285,
-     "degisim": 0.898
+     "son7": 33653,
+     "onceki7": 39257,
+     "degisim": 0.857
     },
     "trEnOran": null
    },
@@ -3422,14 +3381,14 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 12002,
-     "onceki7": 9154,
-     "degisim": 1.311
+     "son7": 12750,
+     "onceki7": 9076,
+     "degisim": 1.405
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": false,
@@ -3474,50 +3433,6 @@ SAHNE_GUN({
    },
    "sonrakiBolum": null,
    "sonBolum": "2026-12-28"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-17964",
-   "tmdbId": 17964,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "சூப்பர் சிங்கர்",
-   "orijinalAd": "சூப்பர் சிங்கர்",
-   "yil": "2006",
-   "ozet": null,
-   "poster": "/vThkUfJOferJ69yuCCniB7AFRT8.jpg",
-   "arkaplan": "/v7gHGoOMxilXGWt6i9AzXvYw6N4.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "IN"
-   ],
-   "puan": 0.0,
-   "oySayisi": 0,
-   "platformlar": {
-    "flatrate": [
-     "Sun Nxt"
-    ]
-   },
-   "wikidata": null,
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-27"
   },
   {
    "goster": false,
@@ -3568,6 +3483,50 @@ SAHNE_GUN({
   {
    "goster": true,
    "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-17964",
+   "tmdbId": 17964,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "சூப்பர் சிங்கர்",
+   "orijinalAd": "சூப்பர் சிங்கர்",
+   "yil": "2006",
+   "ozet": null,
+   "poster": "/vThkUfJOferJ69yuCCniB7AFRT8.jpg",
+   "arkaplan": "/v7gHGoOMxilXGWt6i9AzXvYw6N4.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "IN"
+   ],
+   "puan": 0.0,
+   "oySayisi": 0,
+   "platformlar": {
+    "flatrate": [
+     "Sun Nxt"
+    ]
+   },
+   "wikidata": null,
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": "2027-01-02",
+   "sonBolum": "2026-12-27"
+  },
+  {
+   "goster": true,
+   "kategori": null,
    "sinyalVar": true,
    "yeniSayilir": false,
    "id": "dizi-61833",
@@ -3608,14 +3567,66 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 2375,
-     "onceki7": 1601,
-     "degisim": 1.483
+     "son7": 2535,
+     "onceki7": 1674,
+     "degisim": 1.514
     },
     "trEnOran": null
    },
    "sonrakiBolum": "2027-01-06",
    "sonBolum": "2026-12-30"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": true,
+   "yeniSayilir": false,
+   "id": "dizi-63913",
+   "tmdbId": 63913,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Doctor Foster",
+   "orijinalAd": "Doctor Foster",
+   "yil": "2015",
+   "ozet": "Şüphecilik ve kuşku üzerine kurulmuştur. Her ne kadar dram ağırlıklı bir yapım olsa da bu iki temel duyguya sıkça rastlanıyor. Dizide Gemma Foster ana karakterimiz olan güzel bir bayan. Fakat ailevi yaşantısında yolunda gitmeyen bazı şeyler var. Özellikle kocası Simon’un kendisini aldattığını ve hatta gizli bir ilişkisi olduğunu düşünüyor. Üstelik bundan neredeyse emin. Tek eksiği bunu delillerle yüzüne vuramıyor olması. Oldukça etkileyici bir aşk hikâyesini gözler önüne sererken oyuncu kadrosunda Clare Hope Ashitey, Jodie Comer, Victoria Hamilton, Cheryl Campbell, Martha Howe Douglas, Adam James, Navin Chowdhry, Sara Stewart, Tom Taylor, Robert Pugh ve Thusitha Jayasundera gibi oyuncular rol alıyor. Dram yapımlar hoşunuza gidiyorsa Doctor Foster dizisi tam size göre.",
+   "poster": "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
+   "arkaplan": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
+   "turler": [
+    "Dram"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "puan": 7.0,
+   "oySayisi": 177,
+   "platformlar": {
+    "flatrate": [
+     "TV+"
+    ]
+   },
+   "wikidata": "Q16988855",
+   "wiki": {
+    "tr": "Doctor Foster",
+    "en": "Doctor Foster (TV series)"
+   },
+   "ilgi": {
+    "tr": {
+     "son7": 33,
+     "onceki7": 46,
+     "degisim": 0.717
+    },
+    "en": {
+     "son7": 107880,
+     "onceki7": 53417,
+     "degisim": 2.02
+    },
+    "trEnOran": 0.0003
+   },
+   "sonrakiBolum": "2027-01-03",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": false,
@@ -3705,8 +3716,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-30"
+   "sonrakiBolum": "2027-01-04",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -3746,16 +3757,16 @@ SAHNE_GUN({
    },
    "ilgi": {
     "tr": {
-     "son7": 2,
-     "onceki7": 0,
-     "degisim": null
+     "son7": 1,
+     "onceki7": 1,
+     "degisim": 1.0
     },
     "en": {
-     "son7": 7292,
-     "onceki7": 5045,
-     "degisim": 1.445
+     "son7": 7843,
+     "onceki7": 5607,
+     "degisim": 1.399
     },
-    "trEnOran": 0.0003
+    "trEnOran": 0.0001
    },
    "sonrakiBolum": "2027-01-07",
    "sonBolum": "2026-12-31"
@@ -3896,102 +3907,6 @@ SAHNE_GUN({
    "sonBolum": "2026-12-27"
   },
   {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
-   "id": "dizi-219053",
-   "tmdbId": 219053,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Too Hot to Handle: Almanya",
-   "orijinalAd": "Too Hot to Handle: Germany",
-   "yil": "2023",
-   "ozet": "On ateşli bekâr, tropikal bir cennette bir araya geliyor. Ancak 200.000 avroluk ödülü kazanmak için seksten tamamen vazgeçmeleri gerektiğinden haberleri yok.",
-   "poster": "/pIkSN55bEeYuCS9FGboUNH07V1G.jpg",
-   "arkaplan": "/4m1guHlI0yVzMghmkc3qwn4vFen.jpg",
-   "turler": [
-    "Gerçeklik"
-   ],
-   "ulkeler": [
-    "DE"
-   ],
-   "puan": 6.4,
-   "oySayisi": 32,
-   "platformlar": {
-    "flatrate": [
-     "Netflix"
-    ]
-   },
-   "wikidata": "Q117187530",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-30"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": true,
-   "yeniSayilir": false,
-   "id": "dizi-63913",
-   "tmdbId": 63913,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "Doctor Foster",
-   "orijinalAd": "Doctor Foster",
-   "yil": "2015",
-   "ozet": "Şüphecilik ve kuşku üzerine kurulmuştur. Her ne kadar dram ağırlıklı bir yapım olsa da bu iki temel duyguya sıkça rastlanıyor. Dizide Gemma Foster ana karakterimiz olan güzel bir bayan. Fakat ailevi yaşantısında yolunda gitmeyen bazı şeyler var. Özellikle kocası Simon’un kendisini aldattığını ve hatta gizli bir ilişkisi olduğunu düşünüyor. Üstelik bundan neredeyse emin. Tek eksiği bunu delillerle yüzüne vuramıyor olması. Oldukça etkileyici bir aşk hikâyesini gözler önüne sererken oyuncu kadrosunda Clare Hope Ashitey, Jodie Comer, Victoria Hamilton, Cheryl Campbell, Martha Howe Douglas, Adam James, Navin Chowdhry, Sara Stewart, Tom Taylor, Robert Pugh ve Thusitha Jayasundera gibi oyuncular rol alıyor. Dram yapımlar hoşunuza gidiyorsa Doctor Foster dizisi tam size göre.",
-   "poster": "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
-   "arkaplan": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
-   "turler": [
-    "Dram"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "puan": 7.023,
-   "oySayisi": 177,
-   "platformlar": {
-    "flatrate": [
-     "TV+"
-    ]
-   },
-   "wikidata": "Q16988855",
-   "wiki": {
-    "tr": "Doctor Foster",
-    "en": "Doctor Foster (TV series)"
-   },
-   "ilgi": {
-    "tr": {
-     "son7": 30,
-     "onceki7": 48,
-     "degisim": 0.625
-    },
-    "en": {
-     "son7": 54349,
-     "onceki7": 58241,
-     "degisim": 0.933
-    },
-    "trEnOran": 0.0006
-   },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2017-10-03"
-  },
-  {
    "goster": false,
    "kategori": "anime",
    "sinyalVar": false,
@@ -4034,8 +3949,52 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-12-25"
+   "sonrakiBolum": "2027-01-08",
+   "sonBolum": "2027-01-01"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-219053",
+   "tmdbId": 219053,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "Too Hot to Handle: Almanya",
+   "orijinalAd": "Too Hot to Handle: Germany",
+   "yil": "2023",
+   "ozet": "On ateşli bekâr, tropikal bir cennette bir araya geliyor. Ancak 200.000 avroluk ödülü kazanmak için seksten tamamen vazgeçmeleri gerektiğinden haberleri yok.",
+   "poster": "/pIkSN55bEeYuCS9FGboUNH07V1G.jpg",
+   "arkaplan": "/4m1guHlI0yVzMghmkc3qwn4vFen.jpg",
+   "turler": [
+    "Gerçeklik"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "puan": 6.227,
+   "oySayisi": 33,
+   "platformlar": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "wikidata": "Q117187530",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2026-12-30"
   },
   {
    "goster": true,
@@ -4193,8 +4152,8 @@ SAHNE_GUN({
    "ulkeler": [
     "ES"
    ],
-   "puan": 6.7,
-   "oySayisi": 67,
+   "puan": 6.691,
+   "oySayisi": 68,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -4208,14 +4167,59 @@ SAHNE_GUN({
    "ilgi": {
     "tr": null,
     "en": {
-     "son7": 683,
-     "onceki7": 460,
-     "degisim": 1.485
+     "son7": 1158,
+     "onceki7": 491,
+     "degisim": 2.358
     },
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2025-10-03"
+   "sonrakiBolum": null,
+   "sonBolum": "2027-01-01"
+  },
+  {
+   "goster": true,
+   "kategori": null,
+   "sinyalVar": false,
+   "yeniSayilir": true,
+   "id": "dizi-217745",
+   "tmdbId": 217745,
+   "tur": "dizi",
+   "koken": "yabanci",
+   "listeler": [
+    "yabanci-dizi"
+   ],
+   "ad": "LOL : Qui rira le dernier ?",
+   "orijinalAd": "LOL : Qui rira le dernier ?",
+   "yil": "2023",
+   "ozet": null,
+   "poster": "/ejupWhNb2LAVTAtMdUhAtiXfdkH.jpg",
+   "arkaplan": "/rDfKqIUELJYPPrv5dUN1be9HPEs.jpg",
+   "turler": [
+    "Gerçeklik",
+    "Komedi"
+   ],
+   "ulkeler": [
+    "CA"
+   ],
+   "puan": 6.2,
+   "oySayisi": 8,
+   "platformlar": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ]
+   },
+   "wikidata": "Q125575782",
+   "wiki": {
+    "tr": null,
+    "en": null
+   },
+   "ilgi": {
+    "tr": null,
+    "en": null,
+    "trEnOran": null
+   },
+   "sonrakiBolum": null,
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -4258,8 +4262,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": null,
-   "sonBolum": "2026-12-28"
+   "sonrakiBolum": "2027-01-03",
+   "sonBolum": "2027-01-01"
   },
   {
    "goster": true,
@@ -4358,51 +4362,6 @@ SAHNE_GUN({
    "kategori": null,
    "sinyalVar": false,
    "yeniSayilir": true,
-   "id": "dizi-217745",
-   "tmdbId": 217745,
-   "tur": "dizi",
-   "koken": "yabanci",
-   "listeler": [
-    "yabanci-dizi"
-   ],
-   "ad": "LOL : Qui rira le dernier ?",
-   "orijinalAd": "LOL : Qui rira le dernier ?",
-   "yil": "2023",
-   "ozet": null,
-   "poster": "/fEjDxv11H3miUB2Q9nJJiuYbV8G.jpg",
-   "arkaplan": "/wUg6BaGZRGmbXoU50fk4jCFlWpc.jpg",
-   "turler": [
-    "Gerçeklik",
-    "Komedi"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "puan": 6.2,
-   "oySayisi": 8,
-   "platformlar": {
-    "flatrate": [
-     "Amazon Prime Video"
-    ]
-   },
-   "wikidata": "Q125575782",
-   "wiki": {
-    "tr": null,
-    "en": null
-   },
-   "ilgi": {
-    "tr": null,
-    "en": null,
-    "trEnOran": null
-   },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2026-01-22"
-  },
-  {
-   "goster": true,
-   "kategori": null,
-   "sinyalVar": false,
-   "yeniSayilir": true,
    "id": "dizi-286867",
    "tmdbId": 286867,
    "tur": "dizi",
@@ -4422,8 +4381,8 @@ SAHNE_GUN({
    "ulkeler": [
     "IT"
    ],
-   "puan": 7.2,
-   "oySayisi": 14,
+   "puan": 6.767,
+   "oySayisi": 15,
    "platformlar": {
     "flatrate": [
      "Netflix"
@@ -4439,8 +4398,8 @@ SAHNE_GUN({
     "en": null,
     "trEnOran": null
    },
-   "sonrakiBolum": "2027-01-01",
-   "sonBolum": "2025-07-18"
+   "sonrakiBolum": null,
+   "sonBolum": "2027-01-01"
   }
  ]
 });
